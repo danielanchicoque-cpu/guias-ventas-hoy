@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Puedes mandar esa promoción ahora? | Ventas Hoy</title>
+<meta name="description" content="El horario que fija la ley en Colombia para mandar publicidad por WhatsApp, y la lista gratis para que no te la manden a ti.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>¿Puedes mandar esa promoción ahora?</h1>
+<div class="sal" id="s" aria-live="polite"><span id="s1"></span><b id="s2"></b><p id="s3"></p></div>
+<h2>El horario</h2>
+<table><tr><th>Día</th><th>Publicidad por WhatsApp, mensaje, correo o llamada</th></tr><tr><td>Lunes a viernes</td><td>De 7:00 a. m. a 7:00 p. m.</td></tr><tr><td>Sábados</td><td>De 8:00 a. m. a 3:00 p. m.</td></tr><tr><td>Domingos y festivos</td><td><b>Nada</b></td></tr></table>
+<p id="pf"></p>
+<h2>Lo que sí puedes hacer</h2>
+<ul><li><b>Contestar</b> al cliente que te escribió, así sea domingo: es información que él pidió.</li><li><b>Dejar listo</b> el mensaje el domingo y programarlo para el lunes después de las 7 de la mañana.</li></ul>
+<h2>Si tienes un negocio</h2>
+<ol><li>Escríbele solo a quien te dijo que sí quiere promociones, y por el medio que aceptó.</li><li>Dale una salida fácil y bórralo de la lista cuando la use.</li><li>Antes de cada envío, consulta el Registro de Números Excluidos. Las empresas se inscriben gratis en el mismo portal.</li></ol>
+<div class="copia"><pre id="x">Hola, soy [nombre] de [negocio]. ¿Quieres que te escriba por WhatsApp cuando haya promociones?
+Responde SÍ y te agrego. Si después no quieres más, escribe BAJA y te quito de la lista ese mismo día.</pre><button type="button" id="y">Copiar el mensaje</button></div>
+<h2>Si te escriben a ti a toda hora</h2>
+<ol><li>Entra al portal de la Comisión de Regulación de Comunicaciones: <a href="https://tramitescrcom.gov.co/" rel="noopener">tramitescrcom.gov.co</a>.</li><li>Crea tu usuario y busca «Registro de Números Excluidos (RNE)».</li><li>Marca por dónde no quieres publicidad: mensajes de texto, aplicaciones, correo o llamadas. Es gratis.</li></ol>
+<p>Si te siguen escribiendo, puedes quejarte ante la Superintendencia de Industria y Comercio. El registro no bloquea los avisos de tus pagos ni lo que tú pediste.</p>
+<div class="ojo"><p><b>Ojo:</b> esto es una guía, no una asesoría legal. La ley deja que un cliente pida otro horario, pero eso va en un documento aparte.</p></div>
+<footer>Fuentes: Ley 2300 de 2023, artículos 3, 5, 8 y 9 (Secretaría del Senado), y ABC del Registro de Números Excluidos (CRC, 2026). Revisado el 30 de diciembre de 2026.</footer>
+</main><script>
+const q=i=>document.getElementById(i),f=n=>(n<0?"-":"")+"$"+Math.abs(Math.round(n)).toLocaleString("es-CO"),num=s=>+String(s).replace(/\D/g,"")||0;
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+
+const D=864e5,u=(a,m,d)=>new Date(Date.UTC(a,m-1,d)),lun=d=>new Date(+d+((8-d.getUTCDay())%7)*D),K=d=>d.toISOString().slice(0,10);
+function pascua(a){const b=a%19,c=Math.floor(a/100),e=a%100,g=Math.floor((8*c+13)/25),h=(19*b+c-Math.floor(c/4)-g+15)%30,i=Math.floor(e/4),k=e%4,l=(32+2*(c%4)+2*i-h-k)%7,m=Math.floor((b+11*h+22*l)/451),n=h+l-7*m+114;return u(a,Math.floor(n/31),n%31+1)}
+function fest(a){const p=pascua(a),r={},s=(d,n)=>r[K(d)]=n;[[1,1,"Año Nuevo"],[5,1,"Día del Trabajo"],[7,20,"Independencia"],[8,7,"Batalla de Boyacá"],[12,8,"Inmaculada Concepción"],[12,25,"Navidad"]].forEach(([m,d,n])=>s(u(a,m,d),n));[[1,6,"Reyes Magos"],[3,19,"San José"],[6,29,"San Pedro y San Pablo"],[8,15,"Asunción"],[10,12,"Día de la Raza"],[11,1,"Todos los Santos"],[11,11,"Independencia de Cartagena"]].forEach(([m,d,n])=>s(lun(u(a,m,d)),n));[[-3,"Jueves Santo"],[-2,"Viernes Santo"],[43,"Ascensión"],[64,"Corpus Christi"],[71,"Sagrado Corazón"]].forEach(([d,n])=>s(new Date(+p+d*D),n));return r}
+const dia=d=>d.toLocaleDateString("es-CO",{timeZone:"UTC",weekday:"long",day:"numeric",month:"long"});
+function abre(d){const w=d.getUTCDay();return w==0||fest(d.getUTCFullYear())[K(d)]?null:w==6?[8,15]:[7,19]}
+function ahora(){const c=new Date(Date.now()-5*36e5),d=u(c.getUTCFullYear(),c.getUTCMonth()+1,c.getUTCDate()),h=c.getUTCHours()+c.getUTCMinutes()/60,v=abre(d),si=v&&h>=v[0]&&h<v[1],ho=n=>n==15?"3:00 p. m.":n==19?"7:00 p. m.":n+":00 a. m.";q("s").className="sal"+(si?"":" mal");q("s1").textContent="Ahora mismo, "+dia(d)+", hora de Colombia:";q("s2").textContent=si?"Sí puedes":"No puedes";
+if(si)q("s3").textContent="Tienes hasta las "+ho(v[1])+" de hoy.";else{let n=d;if(!(v&&h<v[0]))do n=new Date(+n+D);while(!abre(n));const m=fest(d.getUTCFullYear())[K(d)];q("s3").textContent=(m?"Hoy es festivo: "+m+". ":"")+"Puedes desde el "+dia(n)+" a las "+ho(abre(n)[0])}
+const L=[];for(let i=1;L.length<3&&i<200;i++){const e=new Date(+d+i*D),m=fest(e.getUTCFullYear())[K(e)];m&&L.push(dia(e)+" ("+m+")")}q("pf").textContent="Próximos festivos: "+L.join("; ")+"."}
+ahora();setInterval(ahora,60000);q("y").onclick=()=>copia(q("x").textContent,q("y"));
+</script></body></html>

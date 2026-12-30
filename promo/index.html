@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Tu promoción te deja dinero o te lo quita? | Ventas Hoy</title>
+<meta name="description" content="Escribe tu precio y lo que te cuesta: la hoja te dice si la promoción te sirve y dónde ponerle el freno.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>¿Tu promoción te deja dinero o te lo quita?</h1>
+<p class="intro">Llena tres datos antes de lanzarla. La cuenta se hace con el cliente que más se aprovecha, no con el normal.</p>
+<label for="t">¿Qué promoción quieres hacer?</label><select id="t"><option value="sin">Todo lo que quieras por un solo precio</option><option value="dos">Pague uno y lleve dos</option><option value="des">Descuento en porcentaje</option></select>
+<label for="p" id="lp">Precio que vas a cobrar</label><input id="p" type="text" inputmode="numeric" autocomplete="off" value="35.000">
+<label for="c" id="lc">Lo que te cuesta a ti cada porción</label><input id="c" type="text" inputmode="numeric" autocomplete="off" value="9.000">
+<div id="dd" hidden><label for="d">Descuento (%)</label><input id="d" type="text" inputmode="numeric" autocomplete="off" value="20"></div>
+<div id="dg"><label for="g">¿Cuántas porciones se comería tu cliente más hambriento?</label><input id="g" type="text" inputmode="numeric" autocomplete="off" value="5"></div>
+<div class="sal" id="s" aria-live="polite"><span id="s1"></span><b id="s2"></b><p id="s3"></p></div>
+<p>En el costo suma todo lo que sale de tu bolsillo por cada unidad: ingredientes o mercancía, empaque y comisión de la plataforma.</p>
+<h2>Los tres frenos</h2>
+<ul><li><b>De hora:</b> «de 3 a 6 de la tarde». Llenas las horas flojas y no dañas las buenas.</li>
+<li><b>De cantidad:</b> «las primeras 40 unidades» o «máximo tres repeticiones por persona».</li>
+<li><b>De fecha:</b> «solo este fin de semana». Si sale bien, la repites; si sale mal, ya se acabó.</li></ul>
+<h2>Texto para anunciarla sin problemas</h2>
+<div class="copia"><pre id="x">[Tu promoción] por [precio].
+Del [día] al [día], de [hora] a [hora].
+Máximo [cantidad] por persona, hasta agotar [número] unidades.
+No se junta con otras promociones.</pre><button type="button" id="y">Copiar el texto</button></div>
+<div class="ojo"><p><b>Ojo:</b> los límites van escritos desde el primer anuncio, no cuando el cliente ya está en la caja. En Colombia, si no pones la fecha en que se acaba, la promoción sigue valiendo hasta que avises por los mismos medios que terminó.</p></div>
+<footer>De dónde sale la idea: una cadena de Estados Unidos ofreció cangrejo sin límite en 2003 y perdió 3,3 millones de dólares en siete semanas (CNN, 3 de mayo de 2024). Sobre las promociones en Colombia: Ley 1480 de 2011, artículo 33. Revisado el 30 de diciembre de 2026.</footer>
+</main><script>
+const q=i=>document.getElementById(i),f=n=>(n<0?"-":"")+"$"+Math.abs(Math.round(n)).toLocaleString("es-CO"),num=s=>+String(s).replace(/\D/g,"")||0;
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+
+function calc(){const t=q("t").value,P=num(q("p").value),C=num(q("c").value),D=Math.min(100,num(q("d").value)),G=num(q("g").value)||1;
+q("dd").hidden=t!="des";q("dg").hidden=t!="sin";q("lp").textContent=t=="sin"?"Precio que vas a cobrar":"Precio normal de una unidad";q("lc").textContent=t=="sin"?"Lo que te cuesta a ti cada porción":"Lo que te cuesta a ti una unidad";let a="",b="",c="",mal=false;
+if(!P||!C){a="Escribe el precio y el costo.";b="Falta un dato"}
+else if(t=="sin"){const n=Math.floor(P/C),h=P-C*G;mal=h<0;a="Aguantas hasta";b=n<1?"ninguna porción":n+(n==1?" porción":" porciones");c="Con tu cliente más hambriento ("+G+(G==1?" porción":" porciones")+") "+(h<0?"pierdes "+f(-h)+". Ponle un tope de "+Math.max(1,n-1)+" o sube el precio.":"todavía te quedan "+f(h)+".")}
+else{const nor=P-C,pro=t=="dos"?P-2*C:P*(1-D/100)-C;mal=pro<=0;a="Por cada venta en promoción te quedan";b=f(pro);c=nor<=0?"Ojo: sin promoción ya estás perdiendo. Revisa el precio.":pro<=0?"Así pierdes en cada venta. Baja el descuento o escoge otro producto.":"Sin promoción te quedaban "+f(nor)+". Necesitas "+(Math.ceil(nor/pro*10)/10).toLocaleString("es-CO")+" ventas en promoción para ganar lo mismo que con una normal."}
+q("s1").textContent=a;q("s2").textContent=b;q("s3").textContent=c;q("s").className="sal"+(mal?" mal":"")}
+["p","c"].forEach(i=>q(i).oninput=()=>{const n=num(q(i).value);q(i).value=n?n.toLocaleString("es-CO"):"";calc()});["d","g"].forEach(i=>q(i).oninput=calc);q("t").onchange=calc;q("y").onclick=()=>copia(q("x").textContent,q("y"));calc();
+</script></body></html>
