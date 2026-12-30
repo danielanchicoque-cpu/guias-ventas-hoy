@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diez palabras que hay que buscar antes de firmar | Ventas Hoy</title>
+<meta name="description" content="Pega tu contrato y mira dónde están las diez palabras que más dinero cuestan, qué significan y qué preguntar.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>Diez palabras que hay que buscar antes de firmar</h1>
+<p class="intro">Un contrato largo da pereza. Empieza por estas diez palabras: casi siempre ahí está lo que después duele.</p>
+<h2>Pega tu contrato aquí</h2>
+<label for="c">Copia el texto del PDF o del correo y pégalo</label><textarea id="c" placeholder="Pega aquí el contrato completo o solo un pedazo"></textarea>
+<p>Se revisa en tu celular. No se guarda ni se le envía a nadie.</p>
+<div id="r"></div>
+<h2>Las diez palabras</h2><div id="l"></div>
+<h2>Si el contrato está en papel</h2>
+<ol><li>Tómale una foto a cada hoja.</li><li>Abre la foto en Google Fotos o en Google Lens y toca «Texto» para copiarlo.</li><li>Pégalo arriba.</li></ol>
+<h2>Copia esto y mándalo antes de firmar</h2>
+<div class="copia"><pre id="x">Hola. Antes de firmar quiero dejar claras tres cosas por escrito:
+
+1. ¿Se renueva solo? ¿Con cuántos días tengo que avisar si no sigo?
+2. Si me quiero salir antes, ¿cuánto pago en total?
+3. ¿Qué precio puede subir, cuándo y cuánto?
+
+Me ayudas respondiendo por aquí. Gracias.</pre><button type="button" id="y">Copiar las tres preguntas</button></div>
+<div class="ojo"><p><b>Ojo:</b> buscar palabras no reemplaza leer todo, y esto no es una asesoría legal. Si es un local, un crédito grande o algo que no entiendes, muéstraselo a un abogado antes de firmar. Los consultorios jurídicos de las universidades atienden gratis a quien no puede pagar uno.</p></div>
+<footer>La historia del contrato la contaron The Moscow Times, RBTH y RT en agosto de 2013. Revisado el 30 de diciembre de 2026.</footer>
+</main><script>
+const q=i=>document.getElementById(i),f=n=>(n<0?"-":"")+"$"+Math.abs(Math.round(n)).toLocaleString("es-CO"),num=s=>+String(s).replace(/\D/g,"")||0;
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+
+const P=[["Prórroga",/pr[oó]rrog\w*|renovaci[oó]n\s+autom\w*|renovar\w*\s+autom\w*/gi,"Se renueva solo. Si no avisas a tiempo, quedas amarrado otra vez.","¿Con cuántos días aviso, y por dónde, si no quiero seguir?"],
+["Penal",/penal(?:idad(?:es)?)?(?![a-záéíóú])/gi,"Lo que te cobran por salirte antes o por incumplir.","Si me salgo en el mes tres, ¿cuánto pago en pesos?"],
+["Variable",/variable\w*/gi,"La cuota o la tarifa puede subir.","¿De qué depende, y cuánto ha subido en el último año?"],
+["Permanencia",/permanencia|t[eé]rmino\s+m[ií]nimo|plazo\s+m[ií]nimo/gi,"El tiempo mínimo que te tienes que quedar.","¿Cuántos meses son, y qué pasa si cierro el negocio?"],
+["Preaviso",/preaviso|antelaci[oó]n|anticipaci[oó]n/gi,"Con cuánto tiempo hay que avisar para terminar.","¿Vale avisar por correo, o tiene que ser por carta?"],
+["Incremento",/increment\w*|reajust\w*|IPC/gi,"Cuánto sube el precio cada año. En un local comercial es lo que ustedes acuerden, así que tiene que estar escrito.","¿Cuál es el porcentaje exacto y desde qué mes?"],
+["Solidario",/solidari\w*|codeudor\w*|fiador\w*/gi,"Si el otro no paga, te cobran todo a ti. A veces firma así un socio o un familiar.","¿Hasta qué monto y hasta cuándo respondo?"],
+["En blanco",/en\s+blanco|carta\s+de\s+instrucciones/gi,"Un pagaré con espacios vacíos que después llena la otra parte.","¿Me das copia de la carta de instrucciones firmada?"],
+["Comisión",/comisi[oó]n\w*|cuota\s+de\s+manejo|cargo\w*\s+fijo\w*/gi,"Lo que te cobran por cada venta o por mes, así no vendas.","En un mes en que no venda nada, ¿cuánto pago?"],
+["Unilateral",/unilateral\w*/gi,"Una sola parte puede cambiar o terminar el contrato.","¿Yo también puedo salirme si ustedes cambian algo?"]];
+const el=(t,h,c)=>{const e=document.createElement(t);if(c)e.className=c;e.textContent=h;return e};
+P.forEach((p,i)=>{const d=el("div","");d.style.cssText="border-bottom:1px solid var(--linea);padding:12px 0";const h=el("p","");h.append(el("b",(i+1)+". "+p[0]+". "),document.createTextNode(p[2]));const k=el("p","Pregunta: «"+p[3]+"»");h.style.margin="0 0 4px";k.style.margin="0";d.append(h,k);q("l").append(d)});
+q("c").oninput=()=>{const t=q("c").value.replace(/\s+/g," "),r=q("r");r.innerHTML="";if(t.trim().length<20)return;let n=0;const caja=el("div","");P.forEach(p=>{const m=[...t.matchAll(p[1])];if(!m.length)return;n++;const d=el("div","");d.style.cssText="background:#fff;border:2px solid var(--tinta);border-radius:12px;padding:12px 16px;margin:12px 0";const h=el("p","");h.append(el("b",p[0]),document.createTextNode(" · aparece "+(m.length==1?"una vez":m.length+" veces")));d.append(h);m.slice(0,3).forEach(x=>{const a=Math.max(0,x.index-70),b=x.index+x[0].length,s=el("p","");s.append(document.createTextNode((a?"…":"")+t.slice(a,x.index)),el("mark",x[0]),document.createTextNode(t.slice(b,b+90)+(b+90<t.length?"…":"")));d.append(s)});d.append(el("p","Pregunta: «"+p[3]+"»"));caja.append(d)});r.append(el("h2",n?`Encontré ${n} de las 10`:"No encontré ninguna de las 10"));if(!n)r.append(el("p","Puede que estén dichas con otras palabras. Manda de todos modos las tres preguntas de abajo."));r.append(caja)};
+q("y").onclick=()=>copia(q("x").textContent,q("y"));
+</script></body></html>
