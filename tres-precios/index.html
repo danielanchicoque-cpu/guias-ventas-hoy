@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Arma tus tres precios | Ventas Hoy</title>
-<meta name="description" content="Hoja para poner tres precios al lado de lo que más quieres vender y copiar el texto listo para tu cartel o tu WhatsApp.">
+<meta name="description" content="Estructura para poner tres precios al lado de lo que más quieres vender y copiar el texto listo para tu cartel o tu WhatsApp.">
 <style>
 :root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
 *{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
@@ -30,7 +30,7 @@ fieldset{border:1px solid var(--linea);border-radius:12px;padding:6px 18px 18px;
 </style></head><body><main>
 <p class="marca">Ventas Hoy</p>
 <h1>Arma tus tres precios</h1>
-<p class="intro">Escribe lo que más quieres vender. La hoja te propone una opción más completa para ponerle al lado y te deja el texto listo para copiar.</p>
+<p class="intro">Escribe lo que más quieres vender. Esta estructura te propone una opción más completa para ponerle al lado y te deja el texto listo para copiar.</p>
 
 <fieldset><legend>Lo que más quieres vender</legend>
 <label for="n2">¿Qué es?</label><input class="ancho" id="n2" type="text" value="Torta para 10 personas" autocomplete="off">
@@ -60,7 +60,7 @@ fieldset{border:1px solid var(--linea);border-radius:12px;padding:6px 18px 18px;
 
 <h2>De dónde sale</h2>
 <p>Una tienda de Estados Unidos vendía una máquina de hacer pan a 275 dólares. Cuando le puso al lado una parecida, más grande, a 429, la grande se vendió poco y la de 275 casi dobló sus ventas. Lo contó Itamar Simonson, profesor de Stanford.</p>
-<div class="ojo"><p><b>Ojo:</b> no funciona igual en todos los negocios. El precio que propone la hoja para la grande sale de esa misma proporción (una vez y media, más o menos). Es un punto de partida: cámbialo si tus costos piden otra cosa.</p></div>
+<div class="ojo"><p><b>Ojo:</b> no funciona igual en todos los negocios. El precio que te propone para la grande sale de esa misma proporción (una vez y media, más o menos). Es un punto de partida: cámbialo si tus costos piden otra cosa.</p></div>
 <footer>Fuentes: Itamar Simonson, <i>The effect of product assortment on buyer preferences</i>, Journal of Retailing, 1999; Program on Negotiation, Harvard. Datos revisados el 29 de diciembre de 2026.</footer>
 </main><script>
 const q=i=>document.getElementById(i),f=n=>"$"+Math.round(n).toLocaleString("es-CO"),nu=i=>+q(i).value.replace(/\D/g,"")||0,re=n=>{const u=n>=2e5?5e3:n>=2e4?1e3:n>=2e3?500:50;return Math.round(n/u)*u},esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
