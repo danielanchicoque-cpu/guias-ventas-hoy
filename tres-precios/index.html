@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arma tus tres precios | Ventas Hoy</title>
+<meta name="description" content="Hoja para poner tres precios al lado de lo que más quieres vender y copiar el texto listo para tu cartel o tu WhatsApp.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}td:last-child,th:last-child{text-align:right;white-space:nowrap}
+.total td{font-weight:700;border-bottom:0}.grupo td,.grupo td:last-child{background:#efe8da;font-weight:700;text-align:left}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text]{font:inherit;font-size:22px;width:100%;max-width:320px;padding:12px 14px;border:2px solid var(--tinta);border-radius:9px;background:#fff}
+.op{display:flex;gap:10px;align-items:flex-start;font-weight:400}.op input{width:22px;height:22px;margin-top:4px;flex:none}
+.aparta{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:18px 0}.aparta b{display:block;font-size:34px;line-height:1.2;color:#4ade80;font-variant-numeric:tabular-nums}
+fieldset{border:1px solid var(--linea);border-radius:12px;padding:6px 18px 18px;margin:18px 0;min-width:0}legend{font-weight:700;padding:0 8px;font-size:20px}input[type=text].ancho{max-width:100%;font-size:18px}
+.tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0}.tres div{border:1px solid var(--linea);border-radius:12px;padding:16px;background:#fff}.tres .si{border:3px solid var(--verde)}.tres b{display:block;font-size:26px;line-height:1.25;font-variant-numeric:tabular-nums}.tres span{display:block;overflow-wrap:anywhere}.tres small{display:block;color:var(--suave);font-size:15px}
+#av:empty{display:none}
+</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>Arma tus tres precios</h1>
+<p class="intro">Escribe lo que más quieres vender. La hoja te propone una opción más completa para ponerle al lado y te deja el texto listo para copiar.</p>
+
+<fieldset><legend>Lo que más quieres vender</legend>
+<label for="n2">¿Qué es?</label><input class="ancho" id="n2" type="text" value="Torta para 10 personas" autocomplete="off">
+<label for="p2">Precio</label><input id="p2" type="text" inputmode="numeric" value="60.000" autocomplete="off">
+<label for="c2">¿Cuánto te cuesta hacerla o comprarla?</label><input id="c2" type="text" inputmode="numeric" value="28.000" autocomplete="off"></fieldset>
+<fieldset><legend>La grande</legend>
+<label for="n3">¿Qué trae de más?</label><input class="ancho" id="n3" type="text" value="Torta para 25 personas, con dos sabores" autocomplete="off">
+<label for="c3">¿Cuánto te cuesta?</label><input id="c3" type="text" inputmode="numeric" value="52.000" autocomplete="off"></fieldset>
+<fieldset><legend>La sencilla (si la tienes)</legend>
+<label for="n1">¿Qué es?</label><input class="ancho" id="n1" type="text" value="Torta para 6 personas" autocomplete="off">
+<label for="c1">¿Cuánto te cuesta?</label><input id="c1" type="text" inputmode="numeric" value="19.000" autocomplete="off"></fieldset>
+
+<h2>Tus tres precios</h2>
+<div class="tres" id="r"></div>
+<div class="ojo" id="av" role="status"></div>
+
+<h2>Texto para tu cartel o tu WhatsApp</h2>
+<div class="copia"><pre id="tx"></pre><button id="co" type="button">Copiar el texto</button></div>
+
+<h2>Cómo usarla</h2>
+<ol>
+<li>Pon las tres opciones juntas: en la vitrina, en el catálogo y en el mensaje que mandas.</li>
+<li>Deja en el centro la que quieres vender.</li>
+<li>Ten lista la grande de verdad. Si alguien la pide, se la vendes.</li>
+<li>Pruébala dos semanas y cuenta cuántas vendiste de cada una. Si no cambió nada, prueba con otra opción grande.</li>
+</ol>
+
+<h2>De dónde sale</h2>
+<p>Una tienda de Estados Unidos vendía una máquina de hacer pan a 275 dólares. Cuando le puso al lado una parecida, más grande, a 429, la grande se vendió poco y la de 275 casi dobló sus ventas. Lo contó Itamar Simonson, profesor de Stanford.</p>
+<div class="ojo"><p><b>Ojo:</b> no funciona igual en todos los negocios. El precio que propone la hoja para la grande sale de esa misma proporción (una vez y media, más o menos). Es un punto de partida: cámbialo si tus costos piden otra cosa.</p></div>
+<footer>Fuentes: Itamar Simonson, <i>The effect of product assortment on buyer preferences</i>, Journal of Retailing, 1999; Program on Negotiation, Harvard. Datos revisados el 29 de diciembre de 2026.</footer>
+</main><script>
+const q=i=>document.getElementById(i),f=n=>"$"+Math.round(n).toLocaleString("es-CO"),nu=i=>+q(i).value.replace(/\D/g,"")||0,re=n=>{const u=n>=2e5?5e3:n>=2e4?1e3:n>=2e3?500:50;return Math.round(n/u)*u},esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function c(){for(const i of["p2","c1","c2","c3"]){const v=nu(i);q(i).value=v?v.toLocaleString("es-CO"):""}
+const p=nu("p2"),L=[["La sencilla",q("n1").value.trim(),re(p*.72),nu("c1")],["La que quieres vender",q("n2").value.trim(),p,nu("c2")],["La grande",q("n3").value.trim(),re(p*1.56),nu("c3")]].filter(x=>x[1]);
+q("r").innerHTML=L.map(x=>`<div class="${x[0]=="La que quieres vender"?"si":""}"><small>${x[0]}</small><span>${esc(x[1])}</span><b>${f(x[2])}</b><small>${x[3]?(x[2]-x[3]>=0?"Te quedan "+f(x[2]-x[3]):"Pierdes "+f(x[3]-x[2])):"Escribe el costo"}</small></div>`).join("");
+const m=L.filter(x=>x[3]&&x[2]<=x[3]);q("av").innerHTML=m.length?`<p><b>Revisa:</b> con ese costo, ${m.map(x=>x[0].toLowerCase()).join(" y ")} no te deja ganancia. Súbele el precio o quítale algo.</p>`:"";
+q("tx").textContent="Estas son las opciones:\n\n"+L.map((x,i)=>`${i+1}. ${x[1]}: ${f(x[2])}`).join("\n")+"\n\n¿Cuál te separo?"}
+["n1","n2","n3","p2","c1","c2","c3"].forEach(i=>q(i).addEventListener("input",c));c();
+q("co").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(q("tx").textContent)}catch(e){const r=document.createRange();r.selectNodeContents(q("tx"));const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand("copy")}q("co").textContent="Copiado";setTimeout(()=>q("co").textContent="Copiar el texto",1800)});
+</script></body></html>
