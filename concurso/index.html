@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reglas para tu concurso, listas para copiar | Ventas Hoy</title>
+<meta name="description" content="Llena cuatro datos y copia las reglas de un concurso donde gana el mejor, no el que salga en una ruleta.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>Reglas para tu concurso, listas para copiar</h1>
+<p class="intro">Si el ganador sale al azar, en Colombia es un juego de suerte y necesita permiso. Si gana el mejor, con reglas claras, es un concurso.</p>
+<h2>Llena esto</h2>
+<label for="n">Nombre de tu negocio</label><input type="text" id="n" placeholder="Panadería La Espiga">
+<label for="p">¿Qué vas a regalar?</label><input type="text" id="p" placeholder="Una torta para 12 personas">
+<label for="m">¿Cómo se gana?</label><select id="m"><option value="0">La mejor foto</option><option value="1">La mejor respuesta</option><option value="2">El mejor nombre para un producto</option><option value="3">La mejor receta o idea de uso</option></select>
+<label for="r" id="rl">¿Cuál es el tema o la pregunta?</label><input type="text" id="r">
+<div class="dos"><div><label for="f">Se cierra el día</label><input type="date" id="f"></div><div><label for="g">El ganador se anuncia el</label><input type="date" id="g"></div></div>
+<h2>Tus reglas</h2>
+<div class="copia"><pre id="x"></pre><button type="button" id="y">Copiar las reglas</button></div>
+<h2>Cómo escoger sin suerte</h2>
+<ol><li>Pon a tres personas a calificar de 1 a 5 cada punto. Pueden ser dos de tu equipo y un cliente que no participe.</li><li>Suma los puntos. Gana quien tenga más.</li><li>Si hay empate, gana quien tenga más puntos en el primer criterio. <b>Nunca</b> desempates con una moneda ni con una ruleta: ahí vuelve la suerte.</li><li>Guarda la hoja con los puntajes. Si alguien reclama, la muestras.</li></ol>
+<table><tr><th>Participante</th><th>Punto 1</th><th>Punto 2</th><th>Punto 3</th><th>Total</th></tr><tr><td>Ejemplo A</td><td>5</td><td>4</td><td>4</td><td><b>13</b></td></tr><tr><td>Ejemplo B</td><td>3</td><td>5</td><td>4</td><td>12</td></tr></table>
+<h2>Lo que vuelve a ser suerte</h2>
+<ul><li>«Entre todos los que comenten, sorteamos».</li><li>«Gana el comentario número 100».</li><li>«Más etiquetas, más oportunidades».</li></ul>
+<h2>Si prefieres hacer el sorteo al azar</h2>
+<p>También se puede, pero pides la autorización antes de publicarlo. Los sorteos para promocionar un negocio los autoriza Coljuegos si son para todo el país, y la lotería o entidad de tu departamento si son solo para tu zona. Mira los requisitos en <a href="https://www.coljuegos.gov.co/" rel="noopener">coljuegos.gov.co</a>, en «Juegos promocionales».</p>
+<div class="ojo"><p><b>Ojo:</b> esto es una guía, no una asesoría legal. Si el premio es grande o tienes dudas, pregúntale a Coljuegos antes de publicar.</p></div>
+<footer>Fuentes: Ley 643 de 2001, artículos 5 y 31; Ley 1753 de 2015, artículo 94; Ley 1480 de 2011, artículo 33; Coljuegos, boletín 24 del 4 de noviembre de 2021. Revisado el 30 de diciembre de 2026.</footer>
+</main><script>
+const q=i=>document.getElementById(i),f=n=>(n<0?"-":"")+"$"+Math.abs(Math.round(n)).toLocaleString("es-CO"),num=s=>+String(s).replace(/\D/g,"")||0;
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+
+const M=[["Publica o envía una foto sobre","tu desayuno favorito",["Que sea original","Que se vea bien la foto","Que tenga que ver con el tema"]],["Responde en los comentarios:","¿cuál fue tu mejor cumpleaños y por qué?",["Que sea original","Que cuente una historia","Que responda la pregunta"]],["Propón un nombre para","nuestra nueva torta de café",["Que sea original","Que sea fácil de recordar","Que le quede bien al producto"]],["Comparte tu receta o tu idea para usar","nuestro pan de la semana",["Que sea original","Que se pueda hacer de verdad","Que esté bien explicada"]]];
+const iso=d=>d.toISOString().slice(0,10),h=new Date();q("f").value=iso(new Date(+h+7*864e5));q("g").value=iso(new Date(+h+9*864e5));
+const fe=s=>s?new Date(s+"T12:00:00Z").toLocaleDateString("es-CO",{timeZone:"UTC",weekday:"long",day:"numeric",month:"long",year:"numeric"}):"[fecha]";
+function v(){const m=M[+q("m").value];q("r").placeholder=m[1];q("x").textContent=`CONCURSO DE ${(q("n").value||"[tu negocio]").toUpperCase()}
+
+Premio: ${q("p").value||"[lo que regalas]"}.
+
+Cómo participar: ${m[0]} ${q("r").value||m[1]}
+
+Quién gana: el que tenga más puntos. No es un sorteo. Tres personas califican de 1 a 5 cada uno de estos puntos:
+1. ${m[2][0]}.
+2. ${m[2][1]}.
+3. ${m[2][2]}.
+Si hay empate, gana quien tenga más puntos en el número 1.
+
+Participas hasta el ${fe(q("f").value)} a las 8:00 p. m.
+El ganador se anuncia aquí mismo el ${fe(q("g").value)}, con sus puntajes.
+
+Una participación por persona. Participar es gratis y no hay que comprar nada.
+La entrega del premio se acuerda por mensaje privado. Nunca te vamos a pedir dinero ni claves para entregarlo.
+Esta actividad la organiza el negocio. Instagram, Facebook y TikTok no la patrocinan.`}
+["n","p","m","r","f","g"].forEach(i=>q(i).oninput=v);v();q("y").onclick=()=>copia(q("x").textContent,q("y"));
+</script></body></html>
