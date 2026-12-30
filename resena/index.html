@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El mensaje para pedir una reseña | Ventas Hoy</title>
+<meta name="description" content="Tres mensajes para pedirle una reseña a tus clientes por WhatsApp, con tu enlace directo de Google ya puesto.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],input[type=url]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px}
+.wa{display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;border-radius:9px;border:2px solid #4ade80;color:#4ade80;text-decoration:none;margin-left:8px}
+.p{border:1px solid var(--linea);border-left:7px solid #b9b2a4;background:#fff;border-radius:12px;padding:14px 16px;margin:12px 0}.p p{margin:0 0 10px}.p.ok{border-left-color:#1f9d55;background:#eef9f1}.p.mal{border-left-color:#d7263d;background:#fdf0f0}
+.p .o{display:flex;flex-wrap:wrap;gap:8px}.p .o button{background:#fff;color:var(--tinta);border:2px solid var(--tinta);font-size:16px;padding:9px 14px}.p .o button[aria-pressed=true]{background:var(--tinta);color:#fff}
+.nota{color:var(--suave);font-size:16px}
+.res{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:18px 0}.res b{display:block;font-size:26px;line-height:1.25;color:#4ade80}
+</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>El mensaje para pedir una reseña sin que dé pena</h1>
+<p class="intro">Escribe el nombre de tu negocio, pega tu enlace de Google y copia el mensaje listo. El cliente lo toca y cae derecho en las estrellas.</p>
+
+<h2>Saca tu enlace directo de Google</h2>
+<ol>
+<li>Entra a Google con la cuenta de tu negocio y busca el nombre de tu negocio. Desde un computador es más fácil.</li>
+<li>Toca <b>Leer opiniones</b> y luego <b>Obtener más opiniones</b>.</li>
+<li>Copia el enlace que sale ahí. En el computador también puedes bajar el código QR e imprimirlo para tu mostrador.</li>
+</ol>
+<p class="nota">Si tu negocio todavía no sale en Google, créalo gratis en <a href="https://business.google.com/" rel="noopener">business.google.com</a>.</p>
+
+<label for="n">Nombre de tu negocio</label><input id="n" type="text" autocomplete="off" placeholder="Por ejemplo, Dulces Marta">
+<label for="u">Tu enlace de Google</label><input id="u" type="url" inputmode="url" autocomplete="off" placeholder="https://g.page/r/...">
+
+<h2>Tus tres mensajes</h2>
+<div id="l"></div>
+
+<h2>Cuándo mandarlo</h2>
+<ul>
+<li><b>Apenas te dicen que quedó bueno.</b> Ese es el momento: ya está contento y tiene el celular en la mano.</li>
+<li><b>El mismo día de la entrega.</b> A la semana ya se le olvidó.</li>
+<li><b>Una sola vez, y un solo recordatorio.</b> Si no quiso, sigue siendo tu cliente.</li>
+</ul>
+
+<h2>Cuando te llegue una reseña mala</h2>
+<div class="copia"><pre id="x">Hola, gracias por contarnos. Lamento que te haya pasado eso. Escríbeme por WhatsApp y lo resolvemos hoy mismo.</pre><button type="button" id="y">Copiar la respuesta</button></div>
+
+<div class="ojo"><p><b>Ojo:</b> no compres reseñas, no las escribas tú y no des regalos a cambio de estrellas. Google las borra y puede ponerle una marca a tu negocio. Pídeselas a todos tus clientes, no solo a los que crees que te van a poner cinco.</p></div>
+<footer>Fuentes: ayuda de Perfil de Empresa en Google sobre el enlace para pedir opiniones y las políticas de contenido prohibido (interacción falsa e incentivos). Revisado el 30 de diciembre de 2026.</footer>
+</main><script>
+const q=i=>document.getElementById(i);
+const M=[["Recién entregado",(n,u)=>`¡Hola! Gracias por tu compra en ${n} 😊 ¿Te gustó cómo quedó? Si me regalas un minuto, cuéntalo aquí. Nos ayuda muchísimo a que más gente nos encuentre:\n${u}`],["Cuando te dicen que quedó bueno",(n,u)=>`¡Qué alegría leer eso! 🙌 ¿Me ayudas poniéndolo también aquí? Es solo tocar las estrellas y contar cómo te fue:\n${u}`],["Recordatorio, dos días después",(n,u)=>`¡Hola! Soy de ${n}. Te dejo otra vez el enlace por si se te pasó. Si no puedes, no hay problema 😊\n${u}`]];
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+function p(){const n=q("n").value.trim()||"[tu negocio]",u=q("u").value.trim()||"[tu enlace]";q("l").textContent="";for(const[t,f]of M){const s=f(n,u),d=document.createElement("div");d.innerHTML='<h3></h3><div class="copia"><pre></pre><button type="button">Copiar</button><a class="wa" target="_blank" rel="noopener">Abrir WhatsApp</a></div>';d.querySelector("h3").textContent=t;d.querySelector("pre").textContent=s;d.querySelector("button").onclick=e=>copia(s,e.target);d.querySelector("a").href="https://wa.me/?text="+encodeURIComponent(s);q("l").append(d)}try{localStorage.setItem("resena-vh",JSON.stringify([q("n").value,q("u").value]))}catch(e){}}
+try{const g=JSON.parse(localStorage.getItem("resena-vh"));if(g){q("n").value=g[0];q("u").value=g[1]}}catch(e){}
+q("n").oninput=q("u").oninput=p;q("y").onclick=()=>copia(q("x").textContent,q("y"));p();
+</script></body></html>

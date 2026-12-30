@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hoja de comisiones que solo paga la venta buena | Ventas Hoy</title>
+<meta name="description" content="Anota las ventas de tu vendedor y mira cuánto pagarle de comisión: solo cuentan las que se cobraron y no se devolvieron.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}td:last-child,th:last-child{text-align:right;white-space:nowrap}
+.total td{font-weight:700;border-bottom:0}.grupo td,.grupo td:last-child{background:#efe8da;font-weight:700;text-align:left}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px}
+#p{max-width:130px;font-size:22px}
+.v{border:1px solid var(--linea);border-left:7px solid #b9b2a4;background:#fff;border-radius:12px;padding:14px 16px;margin:12px 0;display:grid;grid-template-columns:1.2fr 1fr;gap:10px 12px;align-items:end}
+.v.si{border-left-color:#1f9d55;background:#eef9f1}.v.no{border-left-color:#d7263d;background:#fdf0f0}.v label{margin:0;font-size:15px}
+.op{display:flex;gap:9px;align-items:center;font-weight:500;min-height:48px}.v .op{font-size:17px}.op input{width:24px;height:24px;flex:none;accent-color:#0f7a70}
+.v output{grid-column:1/-1;font-weight:700;font-variant-numeric:tabular-nums}.v .q{grid-column:1/-1;justify-self:start;background:none;color:#8c2433;padding:4px 0;min-height:44px;font-size:16px;text-decoration:underline}
+.aparta{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:18px 0}.aparta b{display:block;font-size:34px;line-height:1.2;color:#4ade80;font-variant-numeric:tabular-nums}
+</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>La hoja de comisiones que no te sale cara</h1>
+<p class="intro">Anota cada venta y marca si el dinero entró y si la devolvieron. La hoja solo le paga a tu vendedor por las ventas buenas.</p>
+
+<label for="n">Nombre del vendedor</label><input id="n" type="text" autocomplete="off" placeholder="Por ejemplo, Camila">
+<label for="p">Comisión (%)</label><input id="p" type="text" inputmode="decimal" value="5" autocomplete="off">
+
+<h2>Las ventas</h2>
+<div id="l"></div>
+<button id="m" type="button">Agregar otra venta</button>
+
+<div class="aparta" aria-live="polite"><span id="quien">Le pagas de comisión:</span><b id="t"></b><span id="r"></span></div>
+<p><button id="w" type="button">Copiar el resumen para enviarlo</button> <span id="ok" role="status"></span></p>
+<p>Lo que escribes se queda guardado en este celular. <button id="z" type="button" style="background:none;color:var(--verde);padding:4px 0;min-height:44px;text-decoration:underline">Empezar un mes nuevo</button></p>
+
+<h2>Las tres reglas para acordar con tu vendedor</h2>
+<ol>
+<li><b>Se paga cuando el dinero entra.</b> Una venta fiada o contra entrega cuenta el día que te pagan, no el día que la anotan.</li>
+<li><b>Si la devuelven, no suma.</b> Si ya la habías pagado, se resta en la hoja del mes siguiente. Déjalo escrito desde el principio.</li>
+<li><b>El descuento tiene un tope.</b> Dile hasta cuánto puede rebajar. Lo que pase de ahí, primero te pregunta.</li>
+</ol>
+
+<h2>Texto para mandárselo</h2>
+<div class="copia"><pre id="x">Hola. Desde este mes las comisiones quedan así:
+1. Te pago comisión por cada venta que ya se cobró.
+2. Si el cliente la devuelve, esa venta no suma.
+3. Puedes dar hasta 10 % de descuento. Si te piden más, me preguntas.
+Cada semana te mando la hoja para que la revisemos juntos.</pre><button type="button" id="y">Copiar el texto</button></div>
+
+<div class="ojo"><p><b>Ojo:</b> hablen y firmen las reglas antes de empezar, no después. En Colombia las comisiones de un empleado son parte del salario, así que cuentan para sus prestaciones. No le bajes lo que ya ganó: confirma tu caso con tu contador.</p></div>
+<footer>De dónde sale la idea: el historiador Michael Vann cuenta que en Hanói, en 1902, se pagaba por cada cola de rata y la gente terminó criándolas (Vann, 2003, y Vann y Clarke, 2018). Sobre las comisiones: Código Sustantivo del Trabajo, artículo 127. Revisado el 30 de diciembre de 2026.</footer>
+</main><script>
+const q=i=>document.getElementById(i),f=n=>"$"+Math.round(n).toLocaleString("es-CO"),num=s=>+String(s).replace(/\D/g,"")||0,K="comisiones-vh";
+const EJ=()=>({n:"",p:"5",v:[{q:"Zapatos",m:180000,c:true,d:false},{q:"Bolso",m:120000,c:true,d:true},{q:"Camisa",m:70000,c:false,d:false}]});
+let D;try{D=JSON.parse(localStorage.getItem(K))||EJ()}catch(e){D=EJ()}
+const buena=v=>v.c&&!v.d,pc=()=>Math.min(100,parseFloat(String(D.p).replace(",","."))||0)/100;
+function suma(){let s=0,b=0;[...q("l").children].forEach((e,i)=>{const v=D.v[i],g=buena(v)?v.m*pc():0;s+=g;b+=buena(v);e.className="v "+(buena(v)?"si":"no");e.querySelector("output").textContent=buena(v)?"Suma "+f(g):v.d?"No suma: la devolvieron":"Todavía no suma: falta que paguen"});
+q("t").textContent=f(s);q("quien").textContent=D.n.trim()?"Le pagas a "+D.n.trim()+":":"Le pagas de comisión:";q("r").textContent=b+" de "+D.v.length+(D.v.length==1?" venta cuenta.":" ventas cuentan.");try{localStorage.setItem(K,JSON.stringify(D))}catch(e){}return s}
+function pinta(){q("l").textContent="";D.v.forEach((v,i)=>{const e=document.createElement("div");e.innerHTML=`<label>Qué vendió<input type="text" data-k="q" autocomplete="off"></label><label>Valor<input type="text" data-k="m" inputmode="numeric" autocomplete="off"></label><label class="op"><input type="checkbox" data-k="c">Ya pagaron</label><label class="op"><input type="checkbox" data-k="d">Devuelta</label><output></output><button type="button" class="q">Quitar esta venta</button>`;
+e.querySelectorAll("input").forEach(x=>{const k=x.dataset.k;if(x.type=="checkbox"){x.checked=v[k];x.onchange=()=>{v[k]=x.checked;suma()}}else{x.value=k=="m"?(v.m?v.m.toLocaleString("es-CO"):""):v.q;x.oninput=()=>{if(k=="m"){v.m=num(x.value);x.value=v.m?v.m.toLocaleString("es-CO"):""}else v.q=x.value;suma()}}});
+e.querySelector(".q").onclick=()=>{D.v.splice(i,1);pinta()};q("l").append(e)});suma()}
+q("n").value=D.n;q("p").value=D.p;q("n").oninput=()=>{D.n=q("n").value;suma()};q("p").oninput=()=>{D.p=q("p").value;suma()};
+q("m").onclick=()=>{D.v.push({q:"",m:0,c:false,d:false});pinta();q("l").lastChild.querySelector("input").focus()};
+q("z").onclick=()=>{if(confirm("¿Borrar las ventas de esta hoja y empezar de cero?")){D.v=[{q:"",m:0,c:false,d:false}];pinta()}};
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+q("y").onclick=()=>copia(q("x").textContent,q("y"));
+q("w").onclick=()=>{const s=suma();copia("Comisiones"+(D.n.trim()?" de "+D.n.trim():"")+" ("+D.p+" %)\n"+D.v.map(v=>"- "+(v.q||"Venta")+" "+f(v.m)+": "+(buena(v)?"suma "+f(v.m*pc()):v.d?"devuelta, no suma":"falta que paguen")).join("\n")+"\nTotal: "+f(s),q("w"))};
+pinta();
+</script></body></html>
