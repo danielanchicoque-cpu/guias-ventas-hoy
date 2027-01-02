@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Antes de cargar el camión | Ventas Hoy</title>
+<meta name="description" content="La lista para despachar un pedido grande sin que te roben, y el mensaje para confirmar el pago.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>Antes de cargar el camión</h1>
+<p class="intro">Un pedido grande da alegría, y con afán se cometen errores. Marca todo antes de que salga la mercancía.</p>
+<h2>La lista</h2><div id="l"></div><p id="e" aria-live="polite"></p>
+<h2>El mensaje para confirmar el pago</h2>
+<div class="dos"><div><label for="n">Nombre del cliente</label><input type="text" id="n" placeholder="Opcional"></div><div><label for="v">Valor del pedido</label><input type="text" id="v" inputmode="numeric" placeholder="1.200.000"></div></div>
+<div class="copia"><pre id="x"></pre><button type="button" id="y">Copiar el mensaje</button></div>
+<h2>Saldo total y saldo disponible</h2>
+<p>Cuando alguien consigna un cheque, el banco te lo puede mostrar en el saldo antes de saber si tiene fondos. A eso le dicen «en canje». Si el cheque rebota, el banco lo quita. El <b>total</b> incluye ese dinero que todavía no es tuyo. El <b>disponible</b> es lo que de verdad puedes usar.</p>
+<h2>Si ya te robaron</h2>
+<ol><li>Guarda el chat, el número, el comprobante y las cámaras. No borres nada.</li><li>Llama a tu banco y pide por escrito qué pasó con esa consignación.</li><li>Pon la denuncia en <a href="https://adenunciar.policia.gov.co/adenunciar/" rel="noopener">adenunciar.policia.gov.co</a> o en la Fiscalía, línea 122.</li><li>Si vuelven a escribir, no los enfrentes ni les armes una trampa por tu cuenta. Avisa primero a la policía y que ellos digan qué hacer.</li></ol>
+<div class="ojo"><p><b>Ojo:</b> en emergencia, llama al 123. Ningún pedido vale más que tu vida ni la de los que trabajan contigo.</p></div>
+<footer>Fuentes: Secretaría de Seguridad de Bogotá, 17 de octubre de 2025; alerta de la Policía de Bogotá sobre cheques en canje, 14 de febrero de 2026. Revisado el 1 de enero de 2027.</footer>
+</main><script>
+const q=i=>document.getElementById(i),f=n=>(n<0?"-":"")+"$"+Math.abs(Math.round(n)).toLocaleString("es-CO"),num=s=>+String(s).replace(/\D/g,"")||0;
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+
+const L=["El dinero aparece en mi saldo disponible, no solo en el total.","Entré yo a la aplicación o al banco. No me quedé con el pantallazo ni con el comprobante.","Si fue con cheque, el banco me confirmó que ya no está en canje.","El nombre del que pagó es el mismo del que compra, o me explicó por qué no.","Llamé al número del cliente y contestó. Si es empresa, llamé al teléfono que sale en su página, no al del chat.","Sé la dirección exacta de la entrega y quién recibe.","Le tomé foto a la cédula de quien recoge y a la placa del carro.","La factura está hecha y firmada por quien recibe."];
+const C=L.map((s,i)=>{const r=document.createElement("label"),c=document.createElement("input"),t=document.createElement("span");c.type="checkbox";c.id="k"+i;c.style.cssText="width:26px;height:26px;flex:none;margin:0";r.style.cssText="display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--linea);font-weight:400;cursor:pointer;margin:0";t.textContent=s;r.append(c,t);q("l").append(r);c.onchange=e;return c});
+function e(){const n=C.filter(c=>c.checked).length;q("e").textContent=n==L.length?"Todo marcado. Ya puedes cargar.":"Te faltan "+(L.length-n)+". Mientras falte una, la mercancía no sale."}
+function v(){const n=q("n").value.trim(),p=num(q("v").value);q("x").textContent="Hola"+(n?" "+n:"")+". Ya tengo listo tu pedido"+(p?" por "+f(p):"")+".\n\nApenas el pago aparezca en mi saldo disponible, lo cargamos y te aviso la hora. Si fue con cheque, toca esperar a que el banco lo confirme. Así lo hacemos con todos los clientes.\n\n¿Me regalas el nombre completo y la cédula de la persona que va a recibir? Gracias."}
+q("n").oninput=v;q("v").oninput=v;q("v").onblur=()=>{const n=num(q("v").value);if(n)q("v").value=n.toLocaleString("es-CO")};q("y").onclick=()=>copia(q("x").textContent,q("y"));e();v();
+</script></body></html>

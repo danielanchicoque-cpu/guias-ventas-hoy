@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El aviso de las vueltas, listo para imprimir | Ventas Hoy</title>
+<meta name="description" content="El aviso que va en la caja, qué dice la norma y tres trucos para que nunca te falte sencillo.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>El aviso de las vueltas, listo para imprimir</h1>
+<style>@media print{main>*:not(#hoja){display:none!important}body{background:#fff}#hoja{border:0!important;margin:0!important;padding:0!important}}.letrero{background:#fff;border:10px solid #1F8F4E;border-radius:22px;padding:34px 22px;text-align:center;margin:18px 0;color:#14211a}.letrero b{display:block;line-height:1.02}.letrero p{margin:12px 0 0;font-size:clamp(15px,4vw,22px)}</style><p class="intro">Imprímelo y pégalo en la caja, donde el cliente lo lea sin agacharse.</p>
+<div class="letrero" id="hoja"><b style="font-size:clamp(20px,6vw,40px)">Todo peso cuenta</b><b style="font-size:clamp(34px,11vw,82px);color:#1F8F4E;margin-top:14px">Usted tiene derecho a las vueltas exactas</b><p>Si no tenemos sencillo, le damos la cifra de arriba. Nunca menos.</p></div>
+<button type="button" id="i">Imprimir el aviso</button>
+<div class="ojo"><p><b>Ojo:</b> la norma trae un modelo oficial, de 19,5 por 26 centímetros, con su letra y sus logos. Está al final de la <a href="https://normas.cra.gov.co/gestor/docs/circular_superindustria_0007_2017.htm" rel="noopener">Circular Externa 7 de 2017</a>, en el anexo 2. Si quieres ir a la fija, usa ese. Este te sirve mientras tanto: dice lo mismo, pero no es el oficial.</p></div>
+<h2>Cuántos avisos te tocan</h2><label for="n">¿Cuántas cajas tienes?</label><input type="number" id="n" min="1" max="200" value="1" inputmode="numeric"><p id="c"></p>
+<h2>¿Cuánto devuelvo si no tengo sencillo?</h2>
+<div class="dos"><div><label for="v">Las vueltas son</label><input type="text" id="v" inputmode="numeric" value="150"></div><div><label for="m">La moneda más chiquita que tienes</label><select id="m"><option value="50">$50</option><option value="100">$100</option><option value="200" selected>$200</option><option value="500">$500</option><option value="1000">$1.000</option></select></div></div>
+<p id="r" aria-live="polite"></p>
+<h2>Tres trucos para que nunca te falte sencillo</h2>
+<ol><li><b>Ponles precio a tus productos pensando en la moneda que sí tienes.</b> Si en tu zona casi no hay de cincuenta, que tus precios terminen en cien o en quinientos. Cambia el letrero del estante, no la cuenta en la caja.</li><li><b>Arma la base la noche anterior.</b> Deja un tarro aparte con monedas de cada una y no lo mezcles con las ventas. Cuando baje a la mitad, se surte.</li><li><b>Hazte amigo del que recibe monedas todo el día.</b> El parqueadero, el del bus, la máquina de la esquina, la iglesia. A ellos les pesan, a ti te sirven. Cambia un día fijo a la semana.</li></ol>
+<p>Y si el cliente quiere, que pague exacto con código o transferencia. Que sea su decisión.</p>
+<footer>Fuentes: Superintendencia de Industria y Comercio, comunicado del 3 de febrero de 2026, y Circular Externa 7 de 2017, numerales 2.3.2 y 2.3.2.1. Esto es una guía, no una asesoría legal. Revisado el 1 de enero de 2027.</footer>
+</main><script>
+const q=i=>document.getElementById(i),f=n=>(n<0?"-":"")+"$"+Math.abs(Math.round(n)).toLocaleString("es-CO"),num=s=>+String(s).replace(/\D/g,"")||0;
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+
+q("i").onclick=()=>print();
+function a(){const n=Math.max(1,num(q("n").value)),k=Math.ceil(n/3);q("c").textContent=k==1?"Con un aviso cumples. La norma pide uno por cada tres cajas.":"Te tocan "+k+" avisos. La norma pide uno por cada tres cajas, o lo que sobre."}
+function b(){const v=num(q("v").value),m=+q("m").value,t=Math.ceil(v/m)*m;q("r").innerHTML="";if(!v)return;const e=document.createElement("b");e.textContent="Devuelves "+f(t)+". ";q("r").append(e,t==v?"Te da exacto.":"Pones "+f(t-v)+" de más. Eso lo asume el negocio, no el cliente.")}
+q("n").oninput=a;q("v").oninput=b;q("m").onchange=b;a();b();
+</script></body></html>

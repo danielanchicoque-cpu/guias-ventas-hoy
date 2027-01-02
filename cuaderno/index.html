@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La lista de útiles: la carta y el letrero | Ventas Hoy</title>
+<meta name="description" content="La carta para el colegio, dónde quejarse y el letrero para la vitrina de tu papelería.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>La lista de útiles: la carta y el letrero</h1>
+<style>@media print{main>*:not(#hoja){display:none!important}body{background:#fff}#hoja{border:0!important;margin:0!important;padding:0!important}}.letrero{background:#fff;border:10px solid #2A66C4;border-radius:22px;padding:34px 22px;text-align:center;margin:18px 0;color:#14211a}.letrero b{display:block;line-height:1.02}.letrero p{margin:12px 0 0;font-size:clamp(15px,4vw,22px)}</style><p class="intro">Primero la carta para el colegio. Más abajo, el letrero si tienes papelería.</p>
+<h2>¿Qué te pidieron?</h2><div id="l"></div>
+<div class="dos"><div><label for="g">Nombre del colegio</label><input type="text" id="g" placeholder="Opcional"></div><div><label for="k">Curso</label><input type="text" id="k" placeholder="Opcional"></div></div>
+<div class="copia"><pre id="x"></pre><button type="button" id="y">Copiar la carta</button></div>
+<p>Mándala por el correo o la plataforma del colegio, para que quede la fecha. Empieza por las buenas: muchas veces es una lista vieja que nadie revisó.</p>
+<h2>¿Y si no contestan?</h2>
+<ol><li>Habla con el representante de los padres en el Consejo Directivo. Ese consejo es el que aprueba la lista.</li><li>Ponla en la Secretaría de Educación de tu ciudad o de tu departamento. Ellos vigilan a los colegios, públicos y privados.</li><li>Guarda la lista, la carta y lo que te contestaron.</li></ol>
+<h2>Lo que sí pueden pedir</h2><p>Cuadernos, colores, lápices, libros y materiales que se usen para aprender. Una resma también, si es para una clase y no para la oficina.</p>
+<h2>El letrero para tu papelería</h2>
+<div class="letrero" id="hoja"><b style="font-size:clamp(38px,13vw,96px);color:#2A66C4">Tráeme tu lista</b><b style="font-size:clamp(24px,7.4vw,54px);margin-top:12px">y te la entrego armada</b><p id="w">Déjala hoy y recógela completa.</p></div>
+<label for="u">Tu frase de abajo</label><input type="text" id="u" value="Déjala hoy y recógela completa." maxlength="70"><p></p>
+<button type="button" id="i">Imprimir el letrero</button>
+<h2>Cómo armarlas sin enredarte</h2>
+<ol><li>Recibe la foto de la lista por WhatsApp y contesta con dos precios: con marca conocida y sin marca.</li><li>Pide un adelanto y pon la hora de entrega.</li><li>Arma una bolsa por niño, con el nombre y el curso por fuera.</li><li>Ofrece guardar lo del segundo semestre y entregarlo en julio. El papá no paga todo en enero, y tú vendes dos veces.</li></ol>
+<footer>Fuentes: Ley 115 de 1994, artículo 203, modificado por la Ley 1269 de 2008 (multas de 50 a 200 salarios mínimos); Resolución 020309 de 2026 y Circular 002 de 2026 del Ministerio de Educación. Esto es una guía, no una asesoría legal. Revisado el 1 de enero de 2027.</footer>
+</main><script>
+const q=i=>document.getElementById(i),f=n=>(n<0?"-":"")+"$"+Math.abs(Math.round(n)).toLocaleString("es-CO"),num=s=>+String(s).replace(/\D/g,"")||0;
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+
+const L=[["Una marca","exige una marca específica"],["Un solo almacén","pide comprar todo en un almacén determinado"],["Cosas de aseo","incluye elementos de aseo, como papel higiénico o jabón"],["Cosas para la oficina","incluye papelería para la oficina del colegio"],["Todo desde el primer día","no dice en qué momento del año se usa cada cosa"]];
+const C=L.map(s=>{const r=document.createElement("label"),c=document.createElement("input"),t=document.createElement("span");c.type="checkbox";c.style.cssText="width:26px;height:26px;flex:none;margin:0";r.style.cssText="display:flex;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--linea);font-weight:400;cursor:pointer;margin:0";t.textContent=s[0];r.append(c,t);q("l").append(r);c.onchange=v;return c});C[0].checked=true;
+function v(){const g=q("g").value.trim(),k=q("k").value.trim(),s=L.filter((_,i)=>C[i].checked).map(x=>"- "+x[1]+".").join("\n");q("x").textContent="Señores "+(g||"del colegio")+":\n\nRecibí la lista de útiles"+(k?" de "+k:"")+" y quiero que me ayuden a revisarla, porque:\n\n"+(s||"- (marca arriba lo que te pidieron)")+"\n\nEl artículo 203 de la Ley 115 de 1994, modificado por la Ley 1269 de 2008, dice que la lista es para uso pedagógico y que debe aprobarla el Consejo Directivo. El Ministerio de Educación también aclara que no se pueden exigir marcas ni un proveedor.\n\nLes pido, por favor, la lista corregida, con las fechas en que se usa cada material. Quedo pendiente de su respuesta por este medio. Gracias."}
+q("g").oninput=v;q("k").oninput=v;q("y").onclick=()=>copia(q("x").textContent,q("y"));q("u").oninput=()=>q("w").textContent=q("u").value;q("i").onclick=()=>print();v();
+</script></body></html>
