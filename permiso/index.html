@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El permiso para publicar la foto o el video de alguien | Ventas Hoy</title>
+<meta name="description" content="Autorización para usar una imagen, que se llena sola, y el mensaje para pedir que quiten una foto tuya.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}
+.op{display:flex;gap:12px;align-items:flex-start;border-bottom:1px solid var(--linea);padding:12px 0;font-weight:400;margin:0}.op input{width:24px;height:24px;flex:none;margin:3px 0 0;accent-color:var(--verde)}
+</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>El permiso para publicar la foto o el video de alguien</h1>
+<p class="intro">La Corte ya dijo que un permiso que no aclara para qué es, no alcanza. Este sí lo dice.</p>
+<h2>El permiso, ya escrito</h2>
+<div class="dos"><div><label for="ne">Tu negocio</label><input type="text" id="ne" placeholder="Nombre del negocio"></div><div><label for="co">Correo o WhatsApp</label><input type="text" id="co" placeholder="Para pedir que la quiten"></div></div>
+<div class="dos"><div><label for="pe">Quién sale</label><input type="text" id="pe" placeholder="Nombre completo"></div><div><label for="ti">Qué es</label><select id="ti"><option>las fotos</option><option>el video</option><option>las fotos y el video</option><option>el audio y el video de la entrevista</option></select></div></div>
+<label for="pq">Para anunciar qué</label><input type="text" id="pq" placeholder="El corte de cabello que me hice el 5 de enero">
+<label for="do">En dónde se va a publicar</label><input type="text" id="do" placeholder="Instagram, Facebook y TikTok del negocio">
+<div class="dos"><div><label for="ha">Hasta cuándo</label><input type="date" id="ha"></div><div><label for="di">¿Se va a pagar publicidad con eso?</label><select id="di"><option>No</option><option>Sí</option></select></div></div>
+<label class="op"><input type="checkbox" id="me"><span>La persona que sale es menor de edad</span></label>
+<div class="copia" style="margin-top:22px"><pre id="car"></pre><button type="button" onclick="copia(q('car').textContent,this)">Copiar el permiso</button></div>
+<p>Mándalo por WhatsApp <b>antes</b> de publicar y guarda la respuesta. Un "sí, autorizo" por escrito sirve mucho más que un "dale" de palabra.</p>
+<h2>Si la foto es tuya y quieres que la quiten</h2>
+<label for="qu">¿Qué quieres que quiten?</label><input type="text" id="qu" placeholder="La foto del 3 de noviembre en Facebook">
+<div class="copia" style="margin-top:22px"><pre id="qui"></pre><button type="button" onclick="copia(q('qui').textContent,this)">Copiar el mensaje</button></div>
+<p>Toma pantallazo de la publicación, con fecha, antes de escribir. Si no responden, puedes quejarte ante la Superintendencia de Industria y Comercio y, si te está afectando, pedir ayuda para una tutela.</p>
+<h2>Revisa hoy tu página</h2>
+<ul><li>El antes y después de un cliente.</li><li>La persona que trabajaba contigo y ya se fue.</li><li>Las fotos donde salen niños.</li><li>Los pantallazos de chats donde se ve el nombre o el número.</li></ul>
+<div class="ojo"><p><b>Ojo:</b> si es menor de edad, el permiso lo da su mamá, su papá o quien responda por él, y se tiene en cuenta su opinión. Es una guía, no una asesoría legal.</p></div>
+<footer>Fuentes: Corte Constitucional, sentencias T-634 de 2013 y T-241 de 2026. Ley 1581 de 2012, artículos 7, 8, 9 y 15. Revisado el 2 de enero de 2027.</footer>
+</main><script>
+const q=i=>document.getElementById(i);
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+const v=(i,p)=>q(i).value.trim()||p,fe=(s,p)=>s?new Date(s+"T12:00").toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"}):(p||"[fecha]"),pesos=n=>"$"+Math.round(n).toLocaleString("es-CO");
+function pinta(){const m=q("me").checked,p=v("pe","[nombre de quien sale]"),n=v("ne","[negocio]");
+q("car").textContent=`PERMISO PARA USAR MI IMAGEN\n\n${m?"Yo, [nombre de la mamá, el papá o quien responde], autorizo a "+n+" a publicar "+q("ti").value+" donde sale "+p+".":"Yo, "+p+", autorizo a "+n+" a publicar "+q("ti").value+" donde salgo."}\n\n1. Para qué: ${v("pq","[qué se va a anunciar]")}.\n2. En dónde: ${v("do","[redes o sitios exactos]")}.\n3. Hasta cuándo: ${fe(q("ha").value,"[fecha]")}.\n4. Publicidad pagada: ${q("di").value==="Sí"?"sí, se puede usar en anuncios pagados":"no se puede usar en anuncios pagados"}.\n5. No se puede usar para otra cosa, ni pasar a otra empresa, sin volver a preguntarme.\n6. Puedo retirar este permiso cuando quiera, escribiendo a ${v("co","[correo o WhatsApp]")}. El negocio la quita de sus páginas lo más pronto posible.\n\nFecha: [día en que firmas]\nFirma y cédula: __________________`;
+q("qui").textContent=`Hola. En su página está publicada mi imagen: ${v("qu","[cuál y en dónde]")}.\n\nRetiro el permiso que haya dado, si existe, y pido que la quiten de todas sus páginas y de la publicidad. Mi imagen es un dato personal, según la Ley 1581 de 2012.\n\nPor favor confírmenme por aquí cuando la hayan quitado. Gracias.`}
+document.querySelectorAll("input,select,textarea").forEach(e=>{e.addEventListener("input",pinta);e.addEventListener("change",pinta)});pinta();
+</script></body></html>

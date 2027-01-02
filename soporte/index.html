@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cesantías: qué papeles guardar y cuánto te toca | Ventas Hoy</title>
+<meta name="description" content="Qué papeles sirven según para qué las sacas, la calculadora de cesantías y el plazo de febrero.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}
+.op{display:flex;gap:12px;align-items:flex-start;border-bottom:1px solid var(--linea);padding:12px 0;font-weight:400;margin:0}.op input{width:24px;height:24px;flex:none;margin:3px 0 0;accent-color:var(--verde)}
+</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>Cesantías: qué papeles guardar y cuánto te toca</h1>
+<p class="intro">Sirve si vas a sacar las tuyas y también si tienes empleados y te toca consignarlas.</p>
+<h2>Qué papeles necesitas</h2>
+<label for="pa">¿Para qué las vas a sacar?</label><select id="pa"><option value="compra">Comprar vivienda</option><option value="obra">Construir o arreglar mi casa</option><option value="deuda">Abonar o pagar la hipoteca o el predial</option><option value="estudio">Pagar estudio superior o técnico</option><option value="otro">Otra cosa</option></select>
+<div class="copia" style="margin-top:22px"><pre id="lis"></pre><button type="button" onclick="copia(q('lis').textContent,this)">Copiar la lista</button></div>
+<p>Cada fondo puede pedir algo más: confírmalo antes de hacer la solicitud. Con los papeles completos, el pago tiene un plazo de cinco días hábiles.</p>
+<div class="ojo"><p><b>El papel que la gente olvida es el de después.</b> Cuando ya hayas comprado, arreglado o pagado, manda la prueba a tu empresa y pide que te confirmen que la recibieron.</p></div>
+<h2>Cuánto te toca</h2>
+<label for="sa">Salario del mes</label><input type="number" id="sa" inputmode="numeric" placeholder="2000000">
+<label for="au">Auxilio de transporte (si te lo pagan)</label><input type="number" id="au" inputmode="numeric" placeholder="0">
+<div class="dos"><div><label for="de">Trabajaste desde</label><input type="date" id="de"></div><div><label for="ha">Hasta</label><input type="date" id="ha"></div></div>
+<div class="sal" id="sal"><b id="to">Llena el salario y las fechas</b><p id="ex"></p></div>
+<h2>Si tienes empleados</h2>
+<ul><li><b>Antes del 15 de febrero</b> se consignan las cesantías del año anterior en el fondo que escogió cada persona.</li><li><b>En enero</b> se le pagan a la persona, directamente, los intereses: el 12 % al año.</li><li>Si te pasas, la ley cobra <b>un día de salario por cada día de retraso</b>, por cada empleado.</li></ul>
+<label for="ta">¿Cuántos días tarde?</label><input type="number" id="ta" inputmode="numeric" min="0" placeholder="0">
+<div class="sal mal" id="mu" hidden><b id="mut"></b><p>Es lo que se sumaría por una sola persona, con el salario que pusiste arriba.</p></div>
+<div class="ojo"><p><b>Ojo:</b> es una cuenta aproximada para salario fijo. Con salario variable, comisiones u horas extra se usa el promedio. Es una guía, no una asesoría legal ni contable.</p></div>
+<footer>Fuentes: Corte Suprema de Justicia, Sala Laboral, SL245-2026. Código Sustantivo del Trabajo, artículos 249, 254 y 256. Ley 50 de 1990, artículos 99 y 102. Decreto 1562 de 2019. Revisado el 2 de enero de 2027.</footer>
+</main><script>
+const q=i=>document.getElementById(i);
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+const v=(i,p)=>q(i).value.trim()||p,fe=(s,p)=>s?new Date(s+"T12:00").toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"}):(p||"[fecha]"),pesos=n=>"$"+Math.round(n).toLocaleString("es-CO");
+const P={compra:["Promesa de compraventa firmada","Certificado de tradición del inmueble","Después: la escritura registrada a tu nombre"],obra:["Certificado de tradición donde salga que la casa es tuya o de tu pareja","Contrato o cotización de la obra, con nombre y cédula de quien la hace","Después: facturas de materiales, recibos de pago y fotos del antes y el después"],deuda:["Certificado de la deuda del banco, o el recibo del predial","Certificado de tradición del inmueble","Después: el comprobante del abono o del pago"],estudio:["Recibo de matrícula con el valor y el nombre de quien estudia","Prueba de que la institución está aprobada","Si es para tu pareja o tus hijos: registro civil o prueba de la unión","Después: el comprobante de pago de la matrícula"],otro:["Mientras sigas trabajando ahí, casi siempre solo salen para vivienda o estudio","Cuando se termina el contrato, las puedes sacar todas y usarlas en lo que quieras","También existe un retiro para comprar acciones que venda el Estado: pregunta en tu fondo"]};
+function dias(a,b){const A=a.split("-").map(Number),B=b.split("-").map(Number);return (B[0]-A[0])*360+(B[1]-A[1])*30+Math.min(B[2],30)-Math.min(A[2],30)+1}
+function pinta(){const k=q("pa").value;q("lis").textContent="CESANTÍAS · "+q("pa").selectedOptions[0].textContent+"\n\n"+P[k].map(x=>(k==="otro"?"• ":"☐ ")+x).join("\n");
+const s=+q("sa").value||0,a=+q("au").value||0,d=q("de").value,h=q("ha").value;
+if(s>0&&d&&h){const n=dias(d,h);if(n<1||h<d){q("to").textContent="Revisa las fechas";q("ex").textContent="La fecha final tiene que ir después de la primera."}else{const c=(s+a)*n/360,i=c*n*.12/360;q("to").textContent="Cesantías: "+pesos(c);q("ex").textContent="Intereses: "+pesos(i)+". Días contados: "+n+". "+(n>360?"Son más de un año: haz la cuenta por cada año, porque se consignan año por año.":"Con meses de 30 días, como se liquida en Colombia.")}}else{q("to").textContent="Llena el salario y las fechas";q("ex").textContent=""}
+const t=Math.max(0,Math.floor(+q("ta").value||0));q("mu").hidden=!(t>0&&s>0);q("mut").textContent=pesos(s/30*t)}
+document.querySelectorAll("input,select,textarea").forEach(e=>{e.addEventListener("input",pinta);e.addEventListener("change",pinta)});pinta();
+</script></body></html>
