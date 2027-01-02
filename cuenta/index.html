@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La carta para cuando te cierran una cuenta | Ventas Hoy</title>
+<meta name="description" content="Escribe tus datos y te sale la carta con las tres preguntas que obligan a contestar.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>La carta para cuando te cierran una cuenta</h1>
+<p class="intro">Sirve para una aplicación donde trabajas, una red social o una tienda en línea. Pide tres cosas: qué hiciste, dónde está la prueba y cómo te defiendes.</p>
+<label for="app">¿Qué aplicación te cerró la cuenta?</label><input type="text" id="app" placeholder="Nombre de la aplicación">
+<div class="dos"><div><label for="nom">Tu nombre completo</label><input type="text" id="nom"></div><div><label for="doc">Tu cédula</label><input type="text" id="doc" inputmode="numeric"></div>
+<div><label for="cta">Correo o celular de la cuenta</label><input type="text" id="cta"></div><div><label for="fec">Qué día te la cerraron</label><input type="date" id="fec"></div></div>
+<label for="men">Qué mensaje te salió</label><textarea id="men" placeholder="Copia el mensaje tal como aparece"></textarea>
+<label for="uso">¿Para qué la usabas?</label><select id="uso"><option value="trabajo en esa cuenta y de ahí salen mis ingresos">Trabajo ahí</option><option value="por esa cuenta vendo y atiendo a mis clientes">Vendo por ahí</option><option value="ahí tengo mis conversaciones, mis fotos y mis contactos">Es mi cuenta personal</option></select>
+<p>Lo que escribes se queda en tu celular. Esta página no lo guarda ni lo manda.</p>
+<div class="copia"><pre id="car"></pre><button type="button" onclick="copia(q('car').textContent,this)">Copiar la carta</button></div>
+<h2>Antes de mandarla</h2>
+<ol><li><b>Guarda una foto del mensaje</b> que te salió, con la fecha.</li><li><b>Pide la revisión dentro de la aplicación,</b> si todavía te deja. Guarda el número del caso.</li><li><b>Mándala al correo de soporte y al correo legal.</b> Suelen estar al final de los términos y condiciones, y en la política de privacidad.</li><li><b>Anota el día en que la mandaste.</b> Desde ahí se cuenta el plazo.</li></ol>
+<h2>¿Cuándo te tienen que contestar?</h2>
+<label for="env">¿Qué día la mandaste?</label><input type="date" id="env">
+<div class="sal"><b id="pla"></b><p id="plb"></p></div>
+<h2>Si no te contestan</h2>
+<p>Puedes poner una tutela para que te respondan. Es gratis, no necesitas abogado y el juez tiene diez días para decidir. En la <b>personería</b> de tu municipio te ayudan a escribirla. Lleva la carta, la prueba de que la mandaste y la foto del mensaje.</p>
+<div class="ojo"><p><b>Ojo:</b> la carta sirve para que te expliquen y te dejen reclamar. No garantiza que te devuelvan la cuenta. Es una guía, no una asesoría legal.</p></div>
+<h2>¿Y si es WhatsApp, Facebook o Instagram?</h2>
+<p>En junio de 2026, la Corte Constitucional les ordenó tener un trámite para las cuentas de Colombia. Te tienen que decir, en español, qué regla dicen que rompiste, y dejarte reclamar. El caso es la sentencia T-176 de 2026; puedes nombrarla en tu carta.</p>
+<footer>Fuentes: Constitución Política, artículos 23 y 86; Ley 1755 de 2015, artículos 14 y 32; Corte Constitucional, sentencias T-148 y T-176 de 2026. Revisado el 2 de enero de 2027.</footer>
+</main><script>
+const q=i=>document.getElementById(i),f=n=>(n<0?"-":"")+"$"+Math.abs(Math.round(n)).toLocaleString("es-CO"),num=s=>+String(s).replace(/\D/g,"")||0;
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+const v=(i,p)=>q(i).value.trim()||p,fe=s=>new Date(s+"T12:00").toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"});
+function pinta(){const a=v("app","[la aplicación]"),meta=/whats|face|insta|meta/i.test(a);
+q("car").textContent=`Asunto: derecho de petición por el cierre de mi cuenta\n\nSeñores ${a}:\n\nMe llamo ${v("nom","[nombre completo]")}, cédula ${v("doc","[número]")}. Mi cuenta está registrada con ${v("cta","[correo o celular]")}. El ${q("fec").value?fe(q("fec").value):"[fecha]"} me la cerraron y me salió este mensaje: «${v("men","[copia el mensaje]")}».\n\nEs importante para mí: ${q("uso").value}.\n\nLes pido que me respondan por escrito:\n\n1. ¿Qué hice? Díganme qué regla dicen que rompí y qué día pasó.\n2. ¿Dónde están las pruebas? Muéstrenme en qué se basaron y si lo decidió una persona o un sistema automático.\n3. ¿Cómo me defiendo? Díganme cómo pedir que una persona revise mi caso y cuánto se demora.\n\nMientras lo revisan, les pido no borrar la información de mi cuenta. Si fue un error, les pido que me la devuelvan.\n\nHago esta petición con base en el artículo 23 de la Constitución y el artículo 32 de la Ley 1755 de 2015${meta?", y en la sentencia T-176 de 2026 de la Corte Constitucional":", y en la sentencia T-148 de 2026 de la Corte Constitucional"}.\n\nRespóndanme a este correo: ${v("cta","[tu correo]")}.\n\n${v("nom","[nombre completo]")}`;
+const FE=["2027-01-01","2027-01-11","2027-03-22","2027-03-25","2027-03-26","2027-05-01","2027-05-10","2027-05-31","2027-06-07","2027-07-05","2027-07-20","2027-08-07","2027-08-16","2027-10-18","2027-11-01","2027-11-15","2027-12-08","2027-12-25"];
+if(!q("env").value){q("pla").textContent="15 días hábiles";q("plb").textContent="Sin contar sábados, domingos ni festivos. Pon la fecha y te digo el día.";return}
+let d=new Date(q("env").value+"T12:00"),n=0;while(n<15){d.setDate(d.getDate()+1);const s=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");if(d.getDay()%6&&!FE.includes(s))n++}
+q("pla").textContent=d.toLocaleDateString("es-CO",{weekday:"long",day:"numeric",month:"long"});q("plb").textContent="Son 15 días hábiles, ya sin contar fines de semana ni festivos de 2027."}
+document.querySelectorAll("input,select,textarea").forEach(e=>e.addEventListener("input",pinta));pinta();
+</script></body></html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El recibo que te salva de un reclamo | Ventas Hoy</title>
+<meta name="description" content="Llena cuatro datos y te sale el recibo listo para mandar por WhatsApp.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>El recibo que te salva de un reclamo</h1>
+<p class="intro">Sirve para taller, celulares, lavandería, costura o parqueadero. Lo llenas mientras recibes la cosa y se lo mandas al cliente antes de que se vaya.</p>
+<label for="tipo">¿Qué te dejan?</label><select id="tipo"><option value="cel">Un celular o computador</option><option value="ropa">Ropa o calzado</option><option value="moto">Una moto, un carro o una bicicleta</option><option value="otro">Otra cosa</option></select>
+<div class="dos"><div><label for="neg">Tu negocio</label><input type="text" id="neg" placeholder="Arreglos Maru"></div><div><label for="cli">Quién lo deja</label><input type="text" id="cli" placeholder="Nombre completo"></div>
+<div><label for="tel">Su teléfono</label><input type="text" id="tel" inputmode="tel" placeholder="300 000 0000"></div><div><label for="dir">Su dirección</label><input type="text" id="dir" placeholder="Barrio y calle"></div></div>
+<label for="cosa" id="lcosa">Qué es</label><input type="text" id="cosa">
+<label for="dano" id="ldano">Cómo llegó</label><textarea id="dano"></textarea>
+<label for="serv">Qué le vas a hacer</label><input type="text" id="serv" placeholder="Cambio de pantalla">
+<div class="dos"><div><label for="val">Cuánto vale</label><input type="text" id="val" inputmode="numeric" placeholder="120.000"></div><div><label for="abo">Cuánto abonó</label><input type="text" id="abo" inputmode="numeric" placeholder="0"></div>
+<div><label for="ent">Cuándo lo entregas</label><input type="date" id="ent"></div><div><label for="gar">Garantía</label><input type="text" id="gar" placeholder="30 días"></div></div>
+<div class="copia" style="margin-top:22px"><pre id="rec"></pre><button type="button" onclick="copia(q('rec').textContent,this)">Copiar el recibo</button></div>
+<h2>Las cuatro fotos, antes de recibir</h2>
+<p>Tómalas con el cliente al frente y mándaselas en el mismo chat. Así queda la fecha y nadie discute después.</p>
+<ol><li><b>De frente, completo.</b> Que se vea todo de una vez.</li><li><b>Por detrás o por el otro lado.</b> Ahí es donde salen los reclamos.</li><li><b>Cada golpe que ya traía,</b> de cerca: rayón, mancha, botón que falta.</li><li><b id="f4">El número que lo identifica.</b> <span id="f4b"></span></li></ol>
+<h2>Si nunca vuelve por su cosa</h2>
+<p>No se vuelve tuya porque pasaron los días, y tampoco la puedes vender de una vez. La ley te pide este orden:</p>
+<ol><li>Espera <b>un mes</b> desde la fecha en que lo debía recoger.</li><li>Mándale un aviso por escrito y guarda la prueba. Desde ahí tiene <b>dos meses</b> más.</li><li>Si no aparece, la ley lo toma como abandonado. Antes de hacer algo con él, pregunta cómo entregarlo: no te puedes quedar con él ni venderlo para ti.</li></ol>
+<div class="copia"><pre id="avi"></pre><button type="button" onclick="copia(q('avi').textContent,this)">Copiar el aviso</button></div>
+<div class="ojo"><p><b>Ojo:</b> el recibo no te quita la obligación de cuidar lo que te dejan. Te sirve para demostrar cómo llegó. Es una guía, no una asesoría legal.</p></div>
+<footer>Fuentes: Ley 1480 de 2011 (Estatuto del Consumidor), artículo 18. El caso del carro: Juzgado 12 Civil del Circuito de Bogotá, 4 de mayo de 2022. Revisado el 2 de enero de 2027.</footer>
+</main><script>
+const q=i=>document.getElementById(i),f=n=>(n<0?"-":"")+"$"+Math.abs(Math.round(n)).toLocaleString("es-CO"),num=s=>+String(s).replace(/\D/g,"")||0;
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+const T={cel:["Marca y modelo","Motorola G54 azul, con forro","Pantalla rota abajo, rayón en la tapa, prende bien","El serial o IMEI.","En el celular sale marcando *#06#."],ropa:["Qué prenda es","Vestido rojo largo, talla M","Mancha pequeña en la manga, le falta un botón","La etiqueta de la prenda.","Ahí están la marca, la talla y cómo se lava."],moto:["Marca, color y placa","Moto negra, placa ABC 12D","Rayón en el tanque, espejo derecho flojo, media gasolina","La placa y el tablero.","Que se lean los kilómetros y la gasolina."],otro:["Qué es","Licuadora blanca de tres velocidades","Base rayada, el vaso está completo","La marca y el número de serie.","Casi siempre están por debajo o por detrás."]};
+const v=(i,p)=>q(i).value.trim()||p,fe=s=>s?new Date(s+"T12:00").toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"}):"[fecha]";
+function pinta(){const t=T[q("tipo").value];q("lcosa").textContent=t[0];q("cosa").placeholder=t[1];q("dano").placeholder=t[2];q("f4").textContent=t[3];q("f4b").textContent=t[4];
+const va=num(q("val").value),ab=num(q("abo").value),hoy=new Date().toLocaleString("es-CO",{day:"numeric",month:"long",year:"numeric",hour:"numeric",minute:"2-digit"});
+q("rec").textContent=`RECIBO · ${v("neg","[tu negocio]")}\nRecibido: ${hoy}\n\nLo deja: ${v("cli","[nombre]")}\nTeléfono: ${v("tel","[teléfono]")}\nDirección: ${v("dir","[dirección]")}\n\nQué es: ${v("cosa","[qué es]")}\nCómo llegó: ${v("dano","[golpes, rayones, lo que falta]")}\nQué se le hace: ${v("serv","[el trabajo]")}\n\nValor: ${va?f(va):"[valor, o te confirmo y tú decides]"}\nAbono: ${f(ab)}${va?`\nFalta: ${f(Math.max(0,va-ab))}`:""}\nEntrega: ${fe(q("ent").value)}\nGarantía: ${v("gar","[tiempo]")}\n\nTe mando las fotos de cómo llegó. Si ves algo distinto, dímelo ahora.`;
+q("avi").textContent=`Hola, ${v("cli","[nombre]")}. Te escribo de ${v("neg","[tu negocio]")}. Tu ${v("cosa","[qué es]")} está listo desde el ${fe(q("ent").value)}. Desde hoy tienes dos meses para recogerlo. ¿Qué día te queda bien?`}
+document.querySelectorAll("input,select,textarea").forEach(e=>e.addEventListener("input",pinta));pinta();
+</script></body></html>
