@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Te pueden sacar de tu local? | Ventas Hoy</title>
+<meta name="description" content="Pon tus fechas, mira si tienes derecho a que te renueven y copia la carta para pedirlo.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}
+.op{display:flex;gap:12px;align-items:flex-start;border-bottom:1px solid var(--linea);padding:12px 0;font-weight:400;margin:0}.op input{width:24px;height:24px;flex:none;margin:3px 0 0;accent-color:var(--verde)}
+</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>¿Te pueden sacar de tu local?</h1>
+<p class="intro">Es para locales de negocio en arriendo en Colombia, no para vivienda. Pon tus fechas y mira cómo vas.</p>
+<div class="dos"><div><label for="ini">¿Desde cuándo tienes el negocio ahí?</label><input type="date" id="ini"></div><div><label for="fin">¿Cuándo se vence el contrato?</label><input type="date" id="fin"></div></div>
+<label for="mis">¿Ha sido siempre el mismo negocio, sin cerrar?</label><select id="mis"><option value="si">Sí</option><option value="no">No, lo cambié o estuvo cerrado</option></select>
+<label for="dia">¿Estás al día y cumpliendo el contrato?</label><select id="dia"><option value="si">Sí</option><option value="no">No, debo algo o incumplí</option></select>
+<label for="raz">¿Te dijeron por qué no renuevan?</label><select id="raz"><option value="nada">No me han dicho nada</option><option value="porque">Dicen que se acabó el contrato y ya</option><option value="suyo">El dueño lo necesita para él</option><option value="obra">Lo van a tumbar o a reconstruir</option></select>
+<div class="sal" id="sal" aria-live="polite"><b id="st"></b><p id="sp"></p></div>
+<h2>Las tres razones que sí valen</h2>
+<ol><li><b>Que tú hayas incumplido</b> el contrato.</li><li><b>Que el dueño lo necesite</b> para vivir ahí, o para un negocio suyo muy distinto al tuyo.</li><li><b>Que haya que reconstruirlo, tumbarlo o hacer obras</b> que no se puedan hacer contigo adentro.</li></ol>
+<p>En las dos últimas tiene que avisarte <b>seis meses antes</b> de que se acabe el contrato. Si no avisa a tiempo, se renueva igual y por el mismo tiempo.</p>
+<h2>La carta para pedir la renovación</h2>
+<div class="dos"><div><label for="yo">Tu nombre</label><input type="text" id="yo" placeholder="Nombre completo"></div><div><label for="du">A quién se la mandas</label><input type="text" id="du" placeholder="Dueño o inmobiliaria"></div><div><label for="ne">Tu negocio</label><input type="text" id="ne" placeholder="Calzado El Paso"></div><div><label for="di">Dirección del local</label><input type="text" id="di" placeholder="Calle y número"></div></div>
+<div class="copia" style="margin-top:22px"><pre id="car"></pre><button type="button" onclick="copia(q('car').textContent,this)">Copiar la carta</button></div>
+<p>Mándala por correo certificado o por un correo donde quede prueba de que llegó, y guarda los recibos de arriendo.</p>
+<h2>Dos cosas que casi siempre se preguntan</h2>
+<ul><li><b>¿El precio queda igual?</b> No por obligación. Al renovar se puede acordar un precio nuevo, y si no se ponen de acuerdo lo decide un juez con peritos.</li><li><b>¿Y si firmé que renunciaba a esto?</b> No cuenta: la ley dice que ningún acuerdo puede quitarte estos derechos.</li></ul>
+<div class="ojo"><p><b>Ojo:</b> esto es una guía, no una asesoría legal. Si ya te demandaron o te pidieron entregar el local, busca un abogado o el consultorio jurídico gratis de una universidad. No dejes de pagar el arriendo sin preguntar antes.</p></div>
+<footer>Fuentes: Código de Comercio, artículos 518 a 524. Corte Suprema de Justicia, sentencia SC2500-2021. Revisado el 2 de enero de 2027.</footer>
+</main><script>
+const q=i=>document.getElementById(i);
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+const v=(i,p)=>q(i).value.trim()||p,fe=s=>s?new Date(s+"T12:00").toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"}):"[fecha]";
+function pinta(){const a=q("ini").value,b=q("fin").value,c=q("sal");let m=false,t="Pon las dos fechas",p="Con eso te digo si ya cumpliste los dos años y qué fecha tienes que cuidar.";
+if(a&&b){const i=new Date(a+"T12:00"),f=new Date(b+"T12:00"),d=new Date(i);d.setFullYear(d.getFullYear()+2);const s=new Date(f);const di=s.getDate();s.setDate(1);s.setMonth(s.getMonth()-6);s.setDate(Math.min(di,new Date(s.getFullYear(),s.getMonth()+1,0).getDate()));const S=s.toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"}),hoy=new Date();
+if(f<=i){m=true;t="Revisa las fechas";p="El contrato se vence antes de que abrieras el negocio."}
+else if(q("mis").value=="no"||d>f){m=true;t="Todavía no tienes el derecho";p="La ley pide dos años seguidos con el mismo negocio en el mismo local cuando se vence el contrato. Mientras tanto, manda lo que diga tu contrato."}
+else if(q("dia").value=="no"){m=true;t="Ponte al día primero";p="Incumplir es la primera razón por la que sí te pueden negar la renovación."}
+else{const r=q("raz").value;if(r=="suyo"||r=="obra"){const ya=hoy>s;t="Te tiene que avisar antes del "+S;p=(r=="suyo"?"Sirve si es para vivir o para un negocio muy distinto al tuyo. ":"Sirve si la obra no se puede hacer contigo adentro. ")+(ya?"Esa fecha ya pasó: si no te avisó antes, el contrato se renueva igual.":"Si te avisa después de ese día, el contrato se renueva igual.")}
+else{t="Tienes derecho a que te renueven";p=(r=="porque"?"Que se acabe el contrato no es una razón válida. ":"")+"Manda la carta de abajo antes de que se venza. "+(hoy>s?"El plazo para que el dueño te avisara que necesita el local se acabó el "+S+".":"Cuida esta fecha: el "+S+" es el último día para que el dueño te avise si necesita el local o va a reconstruir.")}}}
+c.className="sal"+(m?" mal":"");q("st").textContent=t;q("sp").textContent=p;
+const h=new Date().toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"});
+q("car").textContent=`${h}\n\nSeñores ${v("du","[dueño o inmobiliaria]")}\nAsunto: renovación del contrato de arriendo del local\n\nTengo el negocio ${v("ne","[tu negocio]")} en el local de ${v("di","[dirección]")} desde el ${fe(a)}, de forma continua y con la misma actividad. El contrato se vence el ${fe(b)}.\n\nComo ya completé más de dos años seguidos con el mismo establecimiento, pido la renovación del contrato según el artículo 518 del Código de Comercio. Estoy al día con mis obligaciones.\n\nQuedo atento para acordar las condiciones. Si consideran que aplica alguna de las excepciones de ese artículo, les pido decirme cuál por escrito y dentro del plazo del artículo 520.\n\n${v("yo","[tu nombre y cédula]")}`}
+document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",pinta));pinta();
+</script></body></html>

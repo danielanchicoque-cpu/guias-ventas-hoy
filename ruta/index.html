@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Antes de ir donde un cliente nuevo | Ventas Hoy</title>
+<meta name="description" content="Una lista corta para revisar al cliente antes de salir, la palabra clave de la casa y a qué número llamar.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}
+.op{display:flex;gap:12px;align-items:flex-start;border-bottom:1px solid var(--linea);padding:12px 0;font-weight:400;margin:0}.op input{width:24px;height:24px;flex:none;margin:3px 0 0;accent-color:var(--verde)}
+</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>Antes de ir donde un cliente nuevo</h1>
+<p class="intro">Para domiciliarios, técnicos, manicuristas, fotógrafos y cualquiera que trabaje donde lo llamen. Márcala antes de salir.</p>
+<h2>Lo que sí tiene que estar</h2><label class="op"><input type="checkbox" class="si"><span>El número existe en otra parte: negocio en el mapa, red social o recomendado de alguien.</span></label><label class="op"><input type="checkbox" class="si"><span>La dirección sale en el mapa y es la misma que te dictó.</span></label><label class="op"><input type="checkbox" class="si"><span>Te dijo qué necesita con detalle y aceptó mandar una foto.</span></label><label class="op"><input type="checkbox" class="si"><span>El pago es normal para ese trabajo, no es exageradamente bueno.</span></label><label class="op"><input type="checkbox" class="si"><span>El sitio tiene gente y señal de celular.</span></label><label class="op"><input type="checkbox" class="si"><span>Alguien de tu casa ya tiene la dirección, el número y la hora.</span></label>
+<h2>Lo que nunca debe aparecer</h2><label class="op"><input type="checkbox" class="no"><span>Te pide apagar los datos o el celular.</span></label><label class="op"><input type="checkbox" class="no"><span>Te pide no colgar o no contestarle a nadie más.</span></label><label class="op"><input type="checkbox" class="no"><span>Cambió la dirección cuando ya ibas en camino.</span></label><label class="op"><input type="checkbox" class="no"><span>Te apura y se molesta si preguntas.</span></label>
+<div class="sal mal" id="sal" aria-live="polite"><b id="st"></b><p id="sp"></p></div>
+<h2>El mensaje para tu casa</h2><p>Llénalo y mándalo antes de salir.</p>
+<label for="cl">Cliente y teléfono</label><input type="text" id="cl" placeholder="Carlos, 300 000 0000">
+<label for="di">Dirección</label><input type="text" id="di" placeholder="Barrio, calle y un punto de referencia">
+<div class="dos"><div><label for="hv">A qué hora vuelves</label><input type="text" id="hv" placeholder="5:30 de la tarde"></div><div><label for="pl">Si no aviso, llama a</label><input type="text" id="pl" placeholder="Nombre y teléfono"></div></div>
+<div class="copia" style="margin-top:22px"><pre id="men"></pre><button type="button" onclick="copia(q('men').textContent,this)">Copiar el mensaje</button></div>
+<h2>La palabra clave de la casa</h2>
+<ol><li>Escojan una que nadie pueda sacar de sus redes. Nada de la mascota, el apodo ni el barrio.</li><li>Díganla en persona, no por chat.</li><li>Si alguien llama a decir que te tienen, tu familia pide la palabra. Si no la saben, algo no cuadra.</li></ol>
+<h2>Si llaman a pedir dinero por alguien</h2>
+<ol><li><b>No paguen todavía.</b> Cuelguen y llamen a la persona desde varios teléfonos.</li><li><b>Llamen gratis a la línea 165</b> (Gaula de la Policía) o a la <b>147</b> (Gaula Militar). Atienden a toda hora.</li><li>Guarden números, fotos y mensajes. No borren nada.</li></ol>
+<div class="ojo"><p><b>Ojo:</b> la palabra clave y esta lista ayudan, pero no reemplazan la denuncia. Si sientes que algo está mal, no vayas: un trabajo se repone.</p></div>
+<footer>Fuentes: El Tiempo, 30 de diciembre de 2026 (caso de Sampués y recomendaciones del Gaula Militar); El Universal, 15 de agosto de 2026 (caso de San Jacinto, Policía de Bolívar); El Diario Bogotano, 23 de diciembre de 2026. Revisado el 2 de enero de 2027.</footer>
+</main><script>
+const q=i=>document.getElementById(i);
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+const v=(i,p)=>q(i).value.trim()||p,fe=s=>s?new Date(s+"T12:00").toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"}):"[fecha]";
+function pinta(){const s=[...document.querySelectorAll(".si")],n=[...document.querySelectorAll(".no")],a=s.filter(x=>x.checked).length,m=n.filter(x=>x.checked).length,c=q("sal");
+c.className="sal"+(m||a<s.length?" mal":"");
+q("st").textContent=m?"No vayas":a===s.length?"Todo en orden":"Te falta revisar "+(s.length-a);
+q("sp").textContent=m?"Eso es justo lo que hacen en el falso servicio: te dejan sin comunicación para llamar a tu familia.":a===s.length?"Manda el mensaje de abajo y comparte tu ubicación en tiempo real antes de salir.":"Mientras no puedas marcarlas todas, pídele al cliente un punto con gente o no salgas todavía.";
+q("men").textContent=`Voy donde un cliente nuevo.\nCliente: ${v("cl","[nombre y teléfono]")}\nDirección: ${v("di","[dirección]")}\nVuelvo a las: ${v("hv","[hora]")}\nTe comparto mi ubicación en tiempo real.\n\nSi a esa hora no te he escrito, llámame. Si no contesto, llama a ${v("pl","[otra persona]")}. Y si alguien te pide dinero por mí, pregúntale la palabra clave y llama al 165.`}
+document.querySelectorAll("input").forEach(e=>e.addEventListener("input",pinta));pinta();
+</script></body></html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Si te caes en un negocio, o si se caen en el tuyo | Ventas Hoy</title>
+<meta name="description" content="Qué guardar en los primeros diez minutos, la carta para pedir el video y la hoja de limpieza con hora.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}
+.op{display:flex;gap:12px;align-items:flex-start;border-bottom:1px solid var(--linea);padding:12px 0;font-weight:400;margin:0}.op input{width:24px;height:24px;flex:none;margin:3px 0 0;accent-color:var(--verde)}
+</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>Si te caes en un negocio, o si se caen en el tuyo</h1>
+<p class="intro">Sirve para los dos lados: para quien se cae y para el dueño que quiere demostrar que sí limpió.</p>
+<h2>Si te caíste</h2><p>Primero tu salud. Lo demás lo puede hacer quien esté contigo.</p>
+<ol><li><b>Foto al piso</b> antes de que limpien: lo que te hizo resbalar, de cerca, y otra de lejos donde se vea el pasillo.</li><li><b>Nombre y teléfono</b> de alguien que te vio caer.</li><li><b>Pide que anoten lo que pasó</b> y que te den copia, con hora y nombre de quien te atendió.</li><li><b>Pide el video por escrito</b> ese mismo día. Muchas cámaras borran y graban encima.</li><li><b>Guarda la ropa, los zapatos</b> y los papeles del médico.</li></ol>
+<h2>La carta para que guarden el video</h2>
+<div class="dos"><div><label for="yo">Tu nombre</label><input type="text" id="yo" placeholder="Nombre completo"></div><div><label for="ne">Negocio</label><input type="text" id="ne" placeholder="Nombre y sede"></div><div><label for="fe">Día</label><input type="date" id="fe"></div><div><label for="ho">Hora aproximada</label><input type="text" id="ho" placeholder="4:20 de la tarde"></div></div>
+<label for="lu">En qué parte</label><input type="text" id="lu" placeholder="Pasillo de las frutas">
+<div class="copia" style="margin-top:22px"><pre id="car"></pre><button type="button" onclick="copia(q('car').textContent,this)">Copiar la carta</button></div>
+<p>Tu imagen es un dato personal, y por eso puedes pedir verla. El negocio tiene diez días hábiles para responderte.</p>
+<h2>Si el negocio es tuyo</h2><p>Marca cada limpieza cuando la termines. La hora queda puesta sola, y al final del día te la mandas por WhatsApp.</p>
+<label for="zo">Zona</label><select id="zo"><option>Entrada</option><option>Pasillo</option><option>Baño</option><option>Cocina</option><option>Caja</option></select>
+<label for="qu">Quién limpió</label><input type="text" id="qu" placeholder="Nombre">
+<p><button type="button" id="mas">Anotar limpieza ahora</button></p>
+<div class="copia"><pre id="hoja"></pre><button type="button" onclick="copia(q('hoja').textContent,this)">Copiar la hoja de hoy</button></div>
+<ul><li>Aviso de piso mojado <b>antes</b> de trapear, no después.</li><li>Una vuelta cada hora por donde caen cosas: frutas, hielo, la puerta cuando llueve.</li><li>Si alguien se cae, guarda el video de media hora antes y media hora después.</li></ul>
+<div class="ojo"><p><b>Ojo:</b> tener la foto no asegura ganar una demanda, pero sin prueba es muy difícil. Es una guía, no una asesoría legal. En una emergencia llama al 123.</p></div>
+<footer>Fuentes: Tribunal Superior de Pereira, sentencia SC-0058 del 19 de julio de 2021. Tribunal Superior de Medellín, radicado 05266310300120140074402. Ley 1581 de 2012, artículos 8 y 14. Revisado el 2 de enero de 2027.</footer>
+</main><script>
+const q=i=>document.getElementById(i);
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+const v=(i,p)=>q(i).value.trim()||p,fe=s=>s?new Date(s+"T12:00").toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"}):"[fecha]";
+let L=[];try{const g=JSON.parse(localStorage.getItem("piso")||"null");if(g&&g.d===new Date().toDateString())L=g.l}catch(e){}
+function pinta(){q("car").textContent=`Señores ${v("ne","[negocio]")}\nAsunto: conservar y entregar grabación\n\nEl ${fe(q("fe").value)}, a las ${v("ho","[hora]")}, me caí en: ${v("lu","[parte del negocio]")}.\n\nPido que conserven las grabaciones de esa zona desde treinta minutos antes hasta treinta minutos después, y que me permitan consultar las imágenes donde aparezco, según la Ley 1581 de 2012.\n\nPido también copia del reporte del accidente y del registro de limpieza de ese día.\n\n${v("yo","[tu nombre, cédula y correo]")}`;
+q("hoja").textContent="LIMPIEZA · "+new Date().toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"})+"\n"+(L.length?L.join("\n"):"\nTodavía no has anotado ninguna.")}
+q("mas").onclick=()=>{L.push(new Date().toLocaleTimeString("es-CO",{hour:"numeric",minute:"2-digit"})+"  "+q("zo").value+"  ("+v("qu","sin nombre")+")");try{localStorage.setItem("piso",JSON.stringify({d:new Date().toDateString(),l:L}))}catch(e){}pinta()};
+document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",pinta));pinta();
+</script></body></html>
