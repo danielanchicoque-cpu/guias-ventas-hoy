@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mandaste dinero a quien no era: qué hacer hoy | Ventas Hoy</title>
+<meta name="description" content="El mensaje para pedirlo de vuelta, los pasos para reportarlo y la cuenta de los seis meses.">
+<style>
+:root{--tinta:#15121f;--suave:#5b566b;--fondo:#fbf8f2;--linea:#e4ddcf;--verde:#0f7a70;--panel:#15121f}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:46px 0 12px;letter-spacing:-.01em}
+p,li{max-width:66ch}a{color:var(--verde);font-weight:600}.intro{font-size:20px;color:var(--suave)}
+.marca{font-weight:700;color:var(--verde);margin:0 0 26px}
+ul,ol{padding-left:24px}li{margin:8px 0}
+.copia{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:16px 0}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 16px;font:15px/1.6 ui-monospace,Consolas,monospace}
+button{font:600 17px system-ui,sans-serif;background:#4ade80;color:#0c2a17;border:0;border-radius:9px;padding:13px 20px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7a4fc0;outline-offset:3px}
+.ojo{border:1px solid #e0b64a;background:#fff6dc;border-radius:12px;padding:4px 18px;margin:18px 0}
+code{background:#eee7d8;border-radius:5px;padding:2px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:16px}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--linea);vertical-align:top}
+label{display:block;font-weight:600;margin:16px 0 6px}input[type=text],select{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}
+.sal{background:var(--panel);color:#f4f0ff;border-radius:12px;padding:18px;margin:22px 0}.sal b{display:block;font-size:30px;line-height:1.25;color:#4ade80;font-variant-numeric:tabular-nums}.sal.mal b{color:#ff9b8e}.sal p{margin:8px 0 0}[hidden]{display:none!important}
+textarea{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:96px;color:var(--tinta)}input[type=date],input[type=number]{font:inherit;padding:11px 12px;border:2px solid var(--tinta);border-radius:9px;background:#fff;width:100%;min-height:48px;color:var(--tinta)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:480px){.dos{grid-template-columns:1fr}}.fr{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding:12px 0}.fr p{margin:0}.fr button{flex:none;padding:10px 14px;font-size:15px;min-height:44px}</style></head><body><main>
+<p class="marca">Ventas Hoy</p>
+<h1>Mandaste dinero a quien no era: qué hacer hoy</h1>
+<p class="intro">Entre más rápido lo hagas, mejor. Empieza por el paso uno y no borres nada.</p>
+<h2>1. Guarda la prueba</h2><p>Descarga el comprobante y toma captura del movimiento. Que se vean la fecha, la hora, el valor y la referencia.</p>
+<h2>2. Repórtalo ese mismo día</h2>
+<p><b>Si fue por Nequi</b>, tienes dos caminos:</p>
+<ul><li>Toca <b>Pedir</b>, luego <b>A un Nequi</b>, y pídele el mismo valor al número donde cayó.</li><li>O entra a <b>Movimientos</b>, abre ese envío, toca <b>¿Algún problema con este movimiento?</b> y escoge que lo enviaste al número equivocado. Después, <b>Envía petición</b>.</li></ul>
+<p>La aplicación no lo devuelve sola: la otra persona tiene que aceptar.</p>
+<p><b>Si fue por otro banco o billetera</b>, llama a la línea que sale en tu aplicación o detrás de la tarjeta. Pide que lo registren y que te den un número de caso. No busques la línea en internet: hay teléfonos falsos.</p>
+<h2>3. Pídelo de vuelta</h2>
+<div class="dos"><div><label for="v">¿Cuánto fue?</label><input type="text" id="v" inputmode="numeric" placeholder="200.000"></div><div><label for="d">¿Qué día?</label><input type="date" id="d"></div></div>
+<label for="r">Referencia del comprobante</label><input type="text" id="r" placeholder="Opcional"><p></p>
+<div class="copia"><pre id="x"></pre><button type="button" id="y">Copiar el mensaje</button></div>
+<p>Mándalo con el comprobante. Sin insultos y sin amenazas: ese chat puede ser tu prueba después.</p>
+<h2>4. Si no contesta, denuncia</h2>
+<p>Quedarse con dinero que llegó por error es delito en Colombia. Se llama aprovechamiento de error ajeno. Para denunciar tienes <b>seis meses</b>.</p><p id="s" aria-live="polite"></p>
+<p>Puedes hacerlo en <a href="https://adenunciar.policia.gov.co/adenunciar/" rel="noopener">adenunciar.policia.gov.co</a> o en la Fiscalía, línea 122.</p>
+<h2>¿Y si te llegó a ti?</h2>
+<ol><li><b>No lo gastes.</b> Ese dinero no es tuyo, aunque esté en tu cuenta.</li><li><b>Avisa a tu banco</b> y pide que ellos lo devuelvan. Guarda el número del caso.</li><li><b>No lo mandes a otra cuenta.</b> Si alguien te escribe con afán y te da un número distinto, puede ser una trampa. Devuélvelo solo por donde llegó o por medio del banco.</li></ol>
+<h2>Para que no te vuelva a pasar</h2><p>Antes de confirmar, lee el nombre en voz alta. Si es un valor grande, manda primero mil pesos y espera a que te digan que llegó.</p>
+<div class="ojo"><p><b>Ojo:</b> el banco nunca te pide la clave ni el código para devolverte dinero. Si te los piden, cuelga.</p></div>
+<footer>Fuentes: Código Penal, artículo 252 (aprovechamiento de error ajeno); Ley 906 de 2004, artículos 73 y 74 (seis meses para la querella); La República, 1 de abril de 2026, y Caracol Radio, 25 de enero de 2026, sobre los pasos en Nequi. Las aplicaciones cambian: si un botón se llama distinto, pregunta en la ayuda. Esto es una guía, no una asesoría legal. Revisado el 1 de enero de 2027.</footer>
+</main><script>
+const q=i=>document.getElementById(i),f=n=>(n<0?"-":"")+"$"+Math.abs(Math.round(n)).toLocaleString("es-CO"),num=s=>+String(s).replace(/\D/g,"")||0;
+async function copia(s,b){try{await navigator.clipboard.writeText(s)}catch(e){const a=document.createElement("textarea");a.value=s;document.body.append(a);a.select();document.execCommand("copy");a.remove()}const o=b.textContent;b.textContent="Copiado";setTimeout(()=>b.textContent=o,1600)}
+
+const D=x=>x.toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"});
+function m(){const v=num(q("v").value),d=q("d").value?new Date(q("d").value+"T12:00:00"):null,r=q("r").value.trim();q("x").textContent="Hola, buen día. "+(d?"El "+D(d):"El [día]")+" te envié por error "+(v?f(v):"[la cifra]")+". Me equivoqué de número.\n\nTe mando el comprobante"+(r?", la referencia es "+r:"")+".\n\n¿Me lo puedes devolver a la misma cuenta de donde salió? Ya lo reporté en la aplicación, así que también puedes aceptar la petición desde ahí. Muchas gracias por ayudarme.";
+if(!d){q("s").textContent="Pon arriba el día del envío y te digo hasta cuándo tienes.";return}const h=new Date(d),k=h.getDate();h.setDate(1);h.setMonth(h.getMonth()+6);h.setDate(Math.min(k,new Date(h.getFullYear(),h.getMonth()+1,0).getDate()));const z=Math.ceil((h-new Date())/864e5);q("s").innerHTML="";const b=document.createElement("b");b.textContent=z>0?"Tienes hasta el "+D(h)+". Te quedan "+z+(z==1?" día.":" días."):"Los seis meses se cumplieron el "+D(h)+". Pregunta en un consultorio jurídico qué otro camino tienes.";q("s").append(b)}
+["v","d","r"].forEach(i=>q(i).oninput=m);q("v").onblur=()=>{const n=num(q("v").value);if(n)q("v").value=n.toLocaleString("es-CO")};q("y").onclick=()=>copia(q("x").textContent,q("y"));m();
+</script></body></html>
